@@ -67,10 +67,6 @@
   "he": "הגארד של הבולס, נורמן פאוול, לא שיחק נגד הנאגטס ויעבור הערכה מחודשת מאוחר יותר השבוע בגלל מתיחה קלה בשריר הירך האחורי הימני.",
   "ts": 1795394675.7125611
  },
- "Bulls overcome travel delay and injuries to beat the Timberwolves 117-106": {
-  "he": "הבולס מתגברים על עיכוב בנסיעה ופציעות ומנצחים את הטימברוולבס 117-106",
-  "ts": 1794786719.373556
- },
  "Caleb Wilson has sustained three hand-related injuries in the past year, but the Chicago Bulls rookie said doctors told him they're not connected and that it's a case of \"bad luck,\" he told reporters before his team's game against the Washington Wizards.": {
   "he": "קיילב וילסון סבל משלוש פציעות ביד בשנה האחרונה, אבל השחקן החדש בשיקגו בולס אמר לכתבים לפני המשחק של קבוצתו נגד וושינגטון וויזארדס שהרופאים אמרו לו שאין קשר בין הפציעות וכי מדובר במקרה של \"מזל רע\".",
   "ts": 1795228836.134538
@@ -83,17 +79,9 @@
   "he": "הפורוורד של הקאבלירס, אוון מובלי, יחמיץ לפחות עוד שבעה עד עשרה ימים בזמן שהוא מתאושש מנקע בבוהן הימנית.",
   "ts": 1794883916.3060217
  },
- "Cavaliers overcome short turnaround, missing starters to beat Mavericks": {
-  "he": "הקאבלירס מתגברים על זמן ההכנה הקצר, והשחקנים הפותחים החסרים כדי לנצח את המאבריקס",
-  "ts": 1794786716.3710778
- },
  "Cavaliers' Evan Mobley sidelined another 7-10 days with sprained toe": {
   "he": "אוון מובלי מהקאבלירס ייעדר עוד 7-10 ימים בגלל נקע באצבע ברגל",
   "ts": 1794883915.2138376
- },
- "Cedric Coward has 23 points and 12 rebounds as Grizzlies beat Nets 129-110": {
-  "he": "סדריק קווארד קלע 23 נקודות ולקח 12 ריבאונדים בניצחון הגריזליס על הנטס 129-110",
-  "ts": 1794786717.845126
  },
  "Cooper Flagg has 24 points and 12 assists as Mavericks beat Nuggets 120-101 in NBA Cup contest": {
   "he": "קופר פלאג קלע 24 נקודות ומסר 12 אסיסטים בניצחון המאבריקס על הנאגטס בתוצאה 120-101 במשחק במסגרת גביע ה-NBA",
@@ -355,10 +343,6 @@
   "he": "טרנס שאנון ג'וניור קולע 34 נקודות, שיא הקריירה שלו, והטימברוולבס מנצחים את הטרייל בלייזרס 106-98",
   "ts": 1794888289.066368
  },
- "The Cavaliers were without their entire starting lineup Saturday against the Mavericks after four players were ruled out following travel difficulties.": {
-  "he": "הקאבלירס שיחקו ללא כל החמישייה הפותחת שלהם בשבת נגד המאבריקס, לאחר שארבעה שחקנים לא הורשו לשחק בעקבות קשיים בנסיעות.",
-  "ts": 1794786717.267792
- },
  "The Minnesota Timberwolves downgraded star guard LaMelo Ball to out for Friday night's NBA Cup game vs. the Memphis Grizzlies due to a left ankle sprain.": {
   "he": "מינסוטה טימברוולבס הורידה את הגארד הכוכב לאמלו בול לרשימת הפצועים לקראת משחק גביע ה-NBA של יום שישי בערב נגד ממפיס גריזליס, עקב נקע בקרסול שמאל.",
   "ts": 1795833290.498918
@@ -419,9 +403,17 @@
   "he": "לאמלו בול מהטימברוולבס צולע החוצה במשחק נגד אוקלהומה סיטי ת'אנדר לאחר שפצע את הקרסול השמאלי שלו",
   "ts": 1795704645.658763
  },
+ "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.": {
+  "he": "הגארד של הטריל בלייזרס, ג'ה מוראנט, חזר למגרש נגד הפליקנס ביום ראשון לאחר שהחמיץ כמעט חודש בגלל מתיחה בשריר הירך האחורי.",
+  "ts": 1795999004.8814197
+ },
  "Trail Blazers rule star Deni Avdija out vs. Timberwolves with sore foot": {
   "he": "הטרייל בלייזרס משאירים את הכוכב דני אבדיה מחוץ למשחק נגד הטימברוולבס בגלל כאב בכף הרגל",
   "ts": 1794964094.6450105
+ },
+ "Trail Blazers' Ja Morant returns after missing month with hamstring strain": {
+  "he": "ג'ה מוראנט מטריל בלייזרס חוזר אחרי חודש היעדרות עקב מתיחה בשריר הירך האחורי",
+  "ts": 1795999003.8686678
  },
  "Veteran guard Gabe Vincent signs deal with Kings": {
   "he": "הגארד הוותיק גייב וינסנט חותם על חוזה עם הקינגס",
@@ -463,13 +455,17 @@
   "he": "הוויזארדס מפטרים את המאמן הראשי בריאן קיף לאחר ההפסד המוחץ האחרון",
   "ts": 1795938526.512421
  },
+ "Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe.": {
+  "he": "נשיא הוויזארדס, מייקל וינגר, ציין מאמץ, אחריות וזהות קבוצתית כסיבות שבגינן הקבוצה פיטרה את המאמן בריאן קיף.",
+  "ts": 1795999006.4776876
+ },
+ "Wizards prez cites lack of effort, accountability as reason for coaching change": {
+  "he": "נשיא הוויזארדס מציין חוסר מאמץ ואחריות כסיבה לשינוי המאמן",
+  "ts": 1795999005.6662598
+ },
  "— Cam Spencer scored 26 points, Taylor Hendricks added 20, including a key pair of free throws with 2.3 seconds remaining, and the Memphis Grizzlies set a franchise record with their eighth straight road win, defeating the Cleveland Cavaliers 124-121...": {
   "he": "— קאם ספנסר קלע 26 נקודות, טיילור הנדריקס הוסיף 20, כולל שני זריקות עונשין מכריעות כשנותרו 2.3 שניות, וממפיס גריזליס קבעה שיא מועדון עם הניצחון השמיני שלה ברציפות במשחקי חוץ, כשניצחה את קליבלנד קאבלירס בתוצאה 124-121...",
   "ts": 1795089531.4615746
- },
- "— Cedric Coward had 23 points and 12 rebounds and Taylor Hendricks scored a career-high 22 as Memphis built an early lead and defeated the Brooklyn Nets 129-110 on Saturday night.": {
-  "he": "— סדריק קאוורד קלע 23 נקודות וקטף 12 ריבאונדים, וטיילור הנדריקס קלע 22 נקודות, שיא קריירה, כשממפיס פתחה בפער מוקדם וניצחה את ברוקלין נטס בתוצאה 129-110 בשבת בלילה.",
-  "ts": 1794786718.799977
  },
  "— Cooper Flagg scored 24 points and tied a career-high with 12 assists as the Dallas Mavericks beat the Denver Nuggets 120-101 on Tuesday night, moving into the driver's seat to win their NBA Cup group.": {
   "he": "— קופר פלאג קלע 24 נקודות והשווה את שיא הקריירה שלו עם 12 אסיסטים, כשדאלאס מאבריקס ניצחה את דנוור נאגטס בתוצאה 120-101 ביום שלישי בלילה, ועברה למקום הראשון בדרך לזכייה בבית שלה בגביע ה-NBA.",
@@ -502,10 +498,6 @@
  "— Kevin Durant scored 21 points and Reed Sheppard made six 3-pointers and finished with 20 points as the Houston Rockets beat the Indiana Pacers 119-104 on Wednesday night.": {
   "he": "— קווין דוראנט קלע 21 נקודות וריד שפרד קלע שש שלשות וסיים עם 20 נקודות, כשיוסטון רוקטס ניצחו את אינדיאנה פייסרס בתוצאה 119-104 ביום רביעי בלילה.",
   "ts": 1795056202.380945
- },
- "— Norman Powell scored 23 points, Matas Buzelis added 18 points and nine rebounds, and the short-handed Chicago Bulls won for the second night in a row with a 117-106 victory over the Minnesota Timberwolves on Saturday.": {
-  "he": "— נורמן פאוול קלע 23 נקודות, מטס בוזליס הוסיף 18 נקודות ותשעה ריבאונדים, והשיקגו בולס, ששיחקו עם סגל מצומצם, ניצחו לילה שני ברציפות עם ניצחון 117-106 על מינסוטה טימברוולבס ביום שבת.",
-  "ts": 1794786720.417203
  },
  "— Quentin Grimes scored a career-high 47 points and forced overtime on his 10th 3-pointer with 1.7 seconds left in regulation before the Los Angeles Lakers finished off their ninth consecutive victory, 118-114 over the Charlotte Hornets on Tuesday night.": {
   "he": "— קוונטין גריימס קלע שיא קריירה של 47 נקודות וכפה הארכה עם השלשה העשירית שלו 1.7 שניות לפני תום הזמן הרגיל, לפני שלוס אנג'לס לייקרס סיימה את הניצחון התשיעי ברציפות שלה, 118-114 על שארלוט הורנטס ביום שלישי בלילה.",
