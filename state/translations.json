@@ -59,6 +59,10 @@
   "he": "היו צעד אחד קדימה, ושפרו את סגל הכדורסל הפנטזי שלכם עם העברות או הוספות אלה כל עוד המחיר מתאים.",
   "ts": 1795175970.9169633
  },
+ "Blazers' leading scorer Avdija suffers quad contusion in win": {
+  "he": "אבדיה, הקלע המוביל של הבלייזרס, סובל מחבלה בשריר הארבע-ראשי בניצחון",
+  "ts": 1796047874.7160754
+ },
  "Bulls G Norman Powell sidelined by mild hamstring injury": {
   "he": "גארד הבולס נורמן פאוול יושבת על הספסל עקב פציעה קלה בשריר הירך האחורי",
   "ts": 1795377260.528281
@@ -163,6 +167,10 @@
   "he": "שיעורי השימוש ההיסטוריים מעצימים את ההתקפה של לוקה דונצ'יץ' והלייקרס",
   "ts": 1795097564.2118726
  },
+ "Ja Morant returned against the New Orleans Pelicans on Sunday after missing nearly a month because of a Grade 2 left hamstring strain, scoring 14 points in the fourth quarter to help the Trail Blazers to a 122-109 comeback win.": {
+  "he": "ג'ה מוראנט חזר לשחק נגד ניו אורלינס פליקנס ביום ראשון לאחר שהחמיץ כמעט חודש בגלל מתיחה בדרגה 2 בשריר האחורי של הרגל השמאלית, וקלע 14 נקודות ברבע הרביעי כדי לעזור לטרייל בלייזרס להשיג ניצחון קאמבק בתוצאה 122-109.",
+  "ts": 1796047875.8265371
+ },
  "Jalen Duren to begin rehab assignment in next step to return from injury": {
   "he": "ג'יילן דיורן יתחיל את תוכנית השיקום כצעד הבא בדרכו לחזור מפציעה",
   "ts": 1795564774.7953436
@@ -255,10 +263,6 @@
   "he": "הבאז של ה-NBA: העדכונים האחרונים בנושא טריידים, חדשות, שינויים בסגלים ומידע לעונת 2026-2027",
   "ts": 1795564776.425791
  },
- "NBA transaction glossary: Trade, free agency, extension, CBA terms to know": {
-  "he": "מילון מונחי עסקאות ב-NBA: טרייד, שחקנים חופשיים, הארכת חוזה, מונחי הסכם קיבוצי שיש להכיר",
-  "ts": 1794835590.3990455
- },
  "Nets guard Nolan Traore has been diagnosed with a right hamstring strain and will be re-evaluated in eight to ten weeks, the team announced Monday.": {
   "he": "לקלע נולאן טראורה מהנטס אובחן מתיחה בשריר האחורי של הרגל הימנית, והוא יעבור הערכה מחודשת בעוד שמונה עד עשרה שבועות, הודיעה הקבוצה ביום שני.",
   "ts": 1795448799.285218
@@ -315,10 +319,6 @@
   "he": "סקירה מחודשת של הספורט והתרבות הפופולרית מאז השקת GTA V",
   "ts": 1795121588.0047426
  },
- "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.": {
-  "he": "ראסל ווסטברוק מחזיק בשיא ה-NBA למספר הטריפל-דאבלים הרב ביותר בקריירה. כדאי לראות מי עוד מצטרף אליו ברשימה.",
-  "ts": 1794812486.6250563
- },
  "Sources: Brandon Ingram (Achilles) expected to Clippers debut vs. Rockets": {
   "he": "מקורות: ברנדון אינגרם (אכילס) צפוי לערוך את הופעת הבכורה שלו בקליפרס נגד הרוקטס",
   "ts": 1795207107.4759781
@@ -343,13 +343,13 @@
   "he": "סטיב אלכסנדר בוחן שלושה שחקנים בעלייה ושלושה שחקנים בירידה, וכיצד מנהלי פנטזי צריכים להגיב.",
   "ts": 1795487327.6774652
  },
- "Tatum scores 32, Celtics set franchise history on the way to 131-94 rout of Mavericks": {
-  "he": "טייטום קולע 32 נקודות, הסלטיקס קובעים שיא במועדון בדרך לניצחון 131-94 על המאבריקס",
-  "ts": 1794812487.4964535
- },
  "Terrence Shannon Jr. scores career-high 34 points as Timberwolves beat Trail Blazers 106-98": {
   "he": "טרנס שאנון ג'וניור קולע 34 נקודות, שיא הקריירה שלו, והטימברוולבס מנצחים את הטרייל בלייזרס 106-98",
   "ts": 1794888289.066368
+ },
+ "The Grizzlies' hot start, Thunder's injuries and prominent veteran players struggling are some of the early surprises this season.": {
+  "he": "הפתיחה החמה של הגריזליס, הפציעות של הת'אנדר והמאבק של שחקנים ותיקים בולטים הם חלק מההפתעות הראשונות של העונה הזו.",
+  "ts": 1796047872.127388
  },
  "The Minnesota Timberwolves downgraded star guard LaMelo Ball to out for Friday night's NBA Cup game vs. the Memphis Grizzlies due to a left ankle sprain.": {
   "he": "מינסוטה טימברוולבס הורידה את הגארד הכוכב לאמלו בול לרשימת הפצועים לקראת משחק גביע ה-NBA של יום שישי בערב נגד ממפיס גריזליס, עקב נקע בקרסול שמאל.",
@@ -387,9 +387,9 @@
   "he": "קבוצת ברוקלין נטס, כפי שהיא נקראת כיום, כיבדה את ההיסטוריה שלה בליגת ה-ABA במהלך משחק יום רביעי, וקיבלה בחזרה את ג'וליוס ארווינג וחברים אחרים מקבוצות האליפות שלה מ-1974 ו-1976.",
   "ts": 1795089522.8543198
  },
- "The world of NBA transactions is often difficult to decipher. Our resident GM is here to help.﻿": {
-  "he": "לעיתים קרובות קשה לפענח את עולם העסקאות ב-NBA. המנהל הכללי שלנו כאן כדי לעזור.﻿",
-  "ts": 1794835591.1623194
+ "The seven biggest surprises, trends of the 2026-27 NBA season": {
+  "he": "שבע ההפתעות הגדולות ביותר, מגמות של עונת 2026-27 ב-NBA",
+  "ts": 1796047871.0666223
  },
  "Timberwolves beat the Thunder 113-106 to improve to 3-0 in NBA Cup play": {
   "he": "הטימברוולבס ניצחו את הת'אנדר 113-106 ושיפרו את מאזנם ל-3-0 במשחקי גביע ה-NBA",
@@ -439,6 +439,14 @@
   "he": "הווריורס משאירים את סטף קרי מחוץ לשלושת המשחקים הבאים עקב פציעה בשריר האלכסוני",
   "ts": 1795874295.515171
  },
+ "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.": {
+  "he": "כוכב הווריורס, סטפן קרי, שהושבת עקב קרע בשריר האלכסוני, אמר ביום ראשון שהוא מכוון לחזור למשחק ב-7 בדצמבר בניו אורלינס, ואם לא אז, אז ב-10 בדצמבר בבית נגד דנוור.",
+  "ts": 1796047873.9047182
+ },
+ "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury": {
+  "he": "סטפן קרי מווריורס מכוון לחזור ב-7 או ב-10 בדצמבר מפציעה בשריר האלכסוני",
+  "ts": 1796047872.9650278
+ },
  "Washington Wizards rookie Felix Okpara was suspended five games for throwing a punch that \"made significant contact with the face\" of former Hornets guard Rob Dillingham during a G League game.": {
   "he": "השחקן המתחיל של וושינגטון וויזארדס, פליקס אוקפארה, הושעה מחמישה משחקים בגין נחיתת אגרוף ש\"פגע באופן משמעותי בפניו\" של הגארד לשעבר של ההורנטס, רוב דילינגהאם, במהלך משחק בליגת הפיתוח.",
   "ts": 1795914630.1821976
@@ -446,10 +454,6 @@
  "Wembanyama makes history in 18 minutes, finishes game with 50 points": {
   "he": "ומבניאמה עושה היסטוריה ב-18 דקות, ומסיים את המשחק עם 50 נקודות",
   "ts": 1795348074.8108728
- },
- "Which NBA players have the most triple-doubles of all time?": {
-  "he": "לאילו שחקני NBA יש הכי הרבה טריפל-דאבלים בכל הזמנים?",
-  "ts": 1794812485.6520345
  },
  "With Grand Theft Auto VI's long-awaited release date Thursday, the Heat are partnering with Rockstar Games to offer a topical lead-up event the night before.": {
   "he": "עם תאריך ההשקה המיוחל של Grand Theft Auto VI ביום חמישי, קבוצת ההיט משתפת פעולה עם Rockstar Games כדי להציע אירוע מקדים בנושא בערב שלפני.",
@@ -490,10 +494,6 @@
  "— Jaden McDaniels had 32 points and 10 rebounds, LaMelo Ball added 19 points before leaving with an ankle injury and the Minnesota Timberwolves improved to 3-0 in NBA Cup play with a 113-106 win over the Oklahoma City Thunder on Wednesday night.": {
   "he": "— ג'יידן מקדניאלס קלע 32 נקודות ולקח 10 ריבאונדים, לאמלו בול הוסיף 19 נקודות לפני שעזב עקב פציעה בקרסול, ומינסוטה טימברוולבס שיפרה את מאזנה ל-3-0 במשחקי גביע ה-NBA עם ניצחון 113-106 על אוקלהומה סיטי ת'אנדר ביום רביעי בלילה.",
   "ts": 1795704648.683275
- },
- "— Jayson Tatum scored 32 points in 30 minutes on a night the Boston Celtics set a franchise record for its lead at the end of the opening period on the way to a 131-94 win over the Dallas Mavericks on Sunday night.": {
-  "he": "— ג'ייסון טייטום קלע 32 נקודות ב-30 דקות בערב שבו בוסטון סלטיקס קבעה שיא קבוצתי ליתרון שלה בסוף הרבע הראשון בדרך לניצחון 131-94 על דאלאס מאבריקס במוצאי ראשון.",
-  "ts": 1794812488.660161
  },
  "— Kel’el Ware had a career-high 30 points with 13 rebounds, Ryan Rollins had a season-high 28 points and Brayden Burries added 20 as the Milwaukee Bucks defeated the Oklahoma City Thunder 119-111 on Saturday night in a matchup of short-handed teams.": {
   "he": "— קל'אל וור קלע 30 נקודות, שיא בקריירה שלו, עם 13 ריבאונדים, ראיין רולינס קלע 28 נקודות, שיא העונה שלו, ובריידן בוריס הוסיף 20 נקודות, כשמילווקי באקס ניצחה את אוקלהומה סיטי ת'אנדר בתוצאה 119-111 בשבת בלילה, במשחק בין שתי קבוצות עם סגל מצומצם.",
