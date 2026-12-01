@@ -7,6 +7,10 @@
   "he": "הסנטר של ה-76ers, ג'ואל אמביד, יחמיץ את משחק יום רביעי בערב נגד ההיט עקב מחלה.",
   "ts": 1795661067.3108718
  },
+ "76ers coach Nick Nurse dismissed the narrative that center Joel Embiid has been avoiding matchups against Nuggets center Nikola Jokic ahead of Wednesday night's game versus Denver.": {
+  "he": "מאמן ה-76ers, ניק נרס, דחה את הטענה שלפיה הסנטר ג'ואל אמביד נמנע ממפגשים מול הסנטר של הנאגטס, ניקולה יוקיץ', לקראת המשחק של יום רביעי בערב מול דנוור.",
+  "ts": 1796168147.9959998
+ },
  "76ers forwards Jaylen Brown and Dean Wade will miss Saturday's game against the Bucks with left hamstring injuries, their second straight game out.": {
   "he": "הפורוורדים של ה-76ers, ג'יילן בראון ודין וייד, יחמיצו את המשחק בשבת נגד הבאקס עקב פציעות בשריר הירך האחורי השמאלי, המשחק השני ברציפות שהם יחמיצו.",
   "ts": 1795289885.279693
@@ -99,6 +103,10 @@
   "he": "עליות וירידות בפנטזי: לסחור בדביון מיטשל? להמשיך הלאה מד'ארון פוקס?",
   "ts": 1795487326.752266
  },
+ "Five NBA blockbuster trades that shouldn't wait for February": {
+  "he": "חמש עסקאות ענק ב-NBA שלא צריכות לחכות לפברואר",
+  "ts": 1796168143.8050227
+ },
  "Fred VanVleet's 'fresh slate' is driving Houston's early season success": {
   "he": "ה'דף החדש' של פרד ואן-וולט מניע את ההצלחה של יוסטון בתחילת העונה",
   "ts": 1795182837.747607
@@ -167,10 +175,6 @@
   "he": "ג'יימס הארדן רשם את המשחק ה-26 בקריירה שלו שבו קלע 50 נקודות, ועקף את קובי בראיינט המנוח במספר המשחקים השלישי בגודלו שבהם קלע 50 נקודות בהיסטוריה של ה-NBA.",
   "ts": 1795260853.9658341
  },
- "Jaylen Brown banged up but combines with Joel Embiid to lead 76ers past Nets": {
-  "he": "ג'יילן בראון נפצע אבל משתף פעולה עם ג'ואל אמביד כדי להוביל את הסיקסרס לניצחון על הנטס",
-  "ts": 1794924755.5826573
- },
  "Jaylen Brown exited Philadelphia's NBA Cup game Wednesday night against Miami and was ruled out because of left hamstring tightness.": {
   "he": "ג'יילן בראון עזב את משחק גביע ה-NBA של פילדלפיה ביום רביעי בערב נגד מיאמי והושבת עקב מתיחה בשריר הירך האחורי השמאלי.",
   "ts": 1795661065.8916032
@@ -178,10 +182,6 @@
  "Jaylen Brown exited the 76ers' NBA Cup game against the Heat and was ruled out because of left hamstring tightness.": {
   "he": "ג'יילן בראון עזב את משחק גביע ה-NBA של ה-76ers נגד ההיט והושבת בגלל מתיחה בשריר הירך האחורי השמאלי.",
   "ts": 1795744298.5159879
- },
- "Joel Embiid (37 points) and Jaylen Brown (31) both turned in season highs Monday night as the 76ers beat the Nets with LeBron James sidelined to improve to 12-3.": {
-  "he": "ג'ואל אמביד (37 נקודות) וג'יילן בראון (31) השיגו שניהם את שיאי העונה שלהם ביום שני בערב, כאשר ה-76ers ניצחו את הנטס, בזמן שלברון ג'יימס היה מחוץ למשחק, ושיפרו את מאזנם ל-12-3.",
-  "ts": 1794924756.877576
  },
  "Kansas freshman Tyran Stokes, the projected No. 1 pick in the 2027 NBA draft, left Tuesday's win at UNLV early in the second half.": {
   "he": "טיירן סטוקס, סטודנט שנה א' בקנזס, שנבחר להיות הבחירה מספר 1 בדראפט ה-NBA של 2027, עזב את המשחק שניצחו בו ביום שלישי נגד UNLV בתחילת המחצית השנייה.",
@@ -235,6 +235,14 @@
   "he": "נציב ה-NBA, אדם סילבר, אמר ל-ESPN ביום שני שהוא \"בעל ראש פתוח\" לגבי קיצור משך המשחקים בתקווה להפחית את כמות הפציעות של שחקני הכוכבים, אבל עדיין יש שאלות לגבי האופן שבו זה יקרה.",
   "ts": 1796116864.5927207
  },
+ "NBA trade season is fast approaching. Let's examine five major moves that shouldn't wait until February's deadline.": {
+  "he": "עונת העברות השחקנים ב-NBA מתקרבת במהירות. בואו נבחן חמישה מהלכים עיקריים שלא צריכים לחכות עד למועד האחרון בפברואר.",
+  "ts": 1796168144.528163
+ },
+ "NBA transaction glossary: Trade, free agency, extension, CBA terms to know": {
+  "he": "מילון מונחים של עסקאות ב-NBA: טרייד, שחקנים חופשיים, הארכה, מונחים בהסכם הקיבוצי שיש להכיר",
+  "ts": 1796168145.3202987
+ },
  "Nets guard Nolan Traore has been diagnosed with a right hamstring strain and will be re-evaluated in eight to ten weeks, the team announced Monday.": {
   "he": "לקלע נולאן טראורה מהנטס אובחן מתיחה בשריר האחורי של הרגל הימנית, והוא יעבור הערכה מחודשת בעוד שמונה עד עשרה שבועות, הודיעה הקבוצה ביום שני.",
   "ts": 1795448799.285218
@@ -250,6 +258,14 @@
  "Nets' Nolan Traore has hamstring strain, to be reevaluated in 8-10 weeks": {
   "he": "נוֹלַן טְרָאוֹרֶה מהנטס סובל ממתיחה בשריר הירך האחורי, ויעבור הערכה מחודשת בעוד 8–10 שבועות",
   "ts": 1795448797.9847817
+ },
+ "News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA.": {
+  "he": "חדשות, שמועות וניתוחים של מקורות פנימיים ב-ESPN על ההתרחשויות האחרונות ב-NBA.",
+  "ts": 1796168148.9212658
+ },
+ "Nurse defends Embiid, rejects narrative that Sixers star is ducking Jokic": {
+  "he": "נרס מגן על אמביד, ודוחה את הנרטיב שלפיו כוכב הסיקסרס מתחמק מג'וקיץ'",
+  "ts": 1796168146.9363334
  },
  "Philadelphia 76ers forward Jaylen Brown will miss Wednesday's game against the Orlando Magic with a left hamstring strain, the Sixers announced Tuesday afternoon.": {
   "he": "פילדלפיה 76' הודיעה ביום שלישי אחר הצהריים שהפורוורד ג'יילן בראון יחמיץ את המשחק ביום רביעי נגד אורלנדו מג'יק עקב מתיחה בשריר הירך האחורי השמאלי.",
@@ -371,6 +387,14 @@
   "he": "שבע ההפתעות הגדולות ביותר, מגמות של עונת 2026-27 ב-NBA",
   "ts": 1796047871.0666223
  },
+ "The world of NBA transactions is often difficult to decipher. Our resident GM is here to help.﻿": {
+  "he": "לעיתים קרובות קשה לפענח את עולם העסקאות ב-NBA. המנהל הכללי שלנו כאן כדי לעזור.﻿",
+  "ts": 1796168146.0195322
+ },
+ "There's a reasonable argument that Victor Wembanyama is playing at a higher level on defense now than anyone in NBA history. These numbers prove it.": {
+  "he": "יש טענה סבירה שויקטור וומבניאמה משחק כעת ברמה גבוהה יותר בהגנה מכל אחד אחר בהיסטוריה של ה-NBA. המספרים האלה מוכיחים את זה.",
+  "ts": 1796168150.6017518
+ },
  "Timberwolves beat the Thunder 113-106 to improve to 3-0 in NBA Cup play": {
   "he": "הטימברוולבס ניצחו את הת'אנדר 113-106 ושיפרו את מאזנם ל-3-0 במשחקי גביע ה-NBA",
   "ts": 1795704647.5045962
@@ -418,6 +442,10 @@
  "Victor Wembanyama had his third career 50-point outing in Sunday's win vs. the Pelicans, to go along with 19 rebounds, five blocks and four steals.": {
   "he": "ויקטור וומבניאמה קלע 50 נקודות בפעם השלישית בקריירה שלו בניצחון ביום ראשון נגד הפליקנס, בנוסף ל-19 ריבאונדים, חמישה חסימות וארבע חטיפות.",
   "ts": 1795348075.7656388
+ },
+ "Victor Wembanyama's case as the NBA's greatest defensive player ever": {
+  "he": "הטיעון לכך שויקטור וומבניאמה הוא השחקן ההגנתי הטוב ביותר בכל הזמנים ב-NBA",
+  "ts": 1796168149.7438362
  },
  "Warriors rule Steph Curry out for next 3 games with oblique injury": {
   "he": "הווריורס משאירים את סטף קרי מחוץ לשלושת המשחקים הבאים עקב פציעה בשריר האלכסוני",
