@@ -43,6 +43,10 @@
   "he": "אנטטוקונמפו קלע 22 נקודות ולקח 23 ריבאונדים, וההיט עצרו את רצף הניצחונות של הניקס שעמד על 6 משחקים",
   "ts": 1795853765.510682
  },
+ "As Nikola Jokic's extension looms, Nuggets search for answers around their star": {
+  "he": "ככל שקרב ומתקרב מועד הארכת החוזה של ניקולה יוקיץ', הנאגטס מחפשים תשובות סביב הכוכב שלהם",
+  "ts": 1796227243.4840717
+ },
  "Avdija departs Trail Blazers' game against Pelicans with injury": {
   "he": "אבדיה עוזב את המשחק של הטרייל בלייזרס נגד הפליקנס עקב פציעה",
   "ts": 1796003580.7423434
@@ -115,6 +119,10 @@
   "he": "ליגת הפיתוח של ה-NBA מרחיקה את פליקס אוקפארה ל-5 משחקים בגין אגרוף שנתן לבחירת הלוטרי לשעבר רוב דילינגהאם",
   "ts": 1795914629.041304
  },
+ "Giannis Antetokounmpo, Klay Thompson both score 27, lift Heat past Hawks 105-100": {
+  "he": "יאניס אנטטוקונמפו וקליי תומפסון קולעים 27 נקודות כל אחד, ומעניקים ל-Heat ניצחון על ה-Hawks בתוצאה 105-100",
+  "ts": 1796227246.4039795
+ },
  "Golden State Warriors rule Steph Curry out for next 3 games with oblique injury": {
   "he": "גולדן סטייט ווריורס משאירים את סטף קרי מחוץ למשחקים הבאים בשל פציעה בשריר האלכסוני",
   "ts": 1795833285.7336407
@@ -178,14 +186,6 @@
  "Jaylen Brown exited the 76ers' NBA Cup game against the Heat and was ruled out because of left hamstring tightness.": {
   "he": "ג'יילן בראון עזב את משחק גביע ה-NBA של ה-76ers נגד ההיט והושבת בגלל מתיחה בשריר הירך האחורי השמאלי.",
   "ts": 1795744298.5159879
- },
- "Kansas freshman Tyran Stokes, the projected No. 1 pick in the 2027 NBA draft, left Tuesday's win at UNLV early in the second half.": {
-  "he": "טיירן סטוקס, סטודנט שנה א' בקנזס, שנבחר להיות הבחירה מספר 1 בדראפט ה-NBA של 2027, עזב את המשחק שניצחו בו ביום שלישי נגד UNLV בתחילת המחצית השנייה.",
-  "ts": 1795003358.3571353
- },
- "Kansas' Tyran Stokes to undergo MRI after early exit vs. UNLV": {
-  "he": "טיירן סטוקס מקנזס יעבור בדיקת MRI לאחר יציאה מוקדמת מהמשחק נגד UNLV",
-  "ts": 1795003357.3175695
  },
  "Kel’el Ware scores career-high 30 points as the Bucks beat the Thunder 119-111": {
   "he": "קל'אל וור קולע 30 נקודות, שיא הקריירה שלו, והבאקס מנצחים את הת'אנדר 119-111",
@@ -279,17 +279,9 @@
   "he": "דמיאן לילארד מפורטלנד שיחק במילווקי בפעם הראשונה מאז שהבאקס ויתרו עליו ב-2025, ונתן לאוהדי הבאקס טעימה ממה שהם מפסידים כשקלע 33 נקודות – הכי הרבה העונה – בניצחון של הטריל בלייזרס 124-114 ביום חמישי בערב.",
   "ts": 1795175972.8487163
  },
- "Quentin Grimes becomes 2nd in Lakers history to hit 10 or more 3s in single game": {
-  "he": "קוונטין גריימס הופך לשחקן השני בהיסטוריה של הלייקרס שקלע 10 שלשות או יותר במשחק אחד",
-  "ts": 1795009424.5186522
- },
  "Quentin Grimes scores 47, forces OT with 10th 3-pointer as Lakers rally past Hornets 118-114": {
   "he": "קוונטין גריימס קולע 47 נקודות, מכריח הארכה עם השלשה העשירית שלו, והלייקרס חוזרים מפיגור ומנצחים את ההורנטס 118-114",
   "ts": 1795034886.7487986
- },
- "Quentin Grimes went 16-for-24 overall and 10-for-14 from the 3, becoming the second player in Lakers history to hit 10 or more 3s in a single game in L.A.'s 118-114 win over Charlotte.": {
-  "he": "קוונטין גריימס קלע 16 מתוך 24 סך הכול ו-10 מתוך 14 שלשות, והפך לשחקן השני בהיסטוריה של הלייקרס שקלע 10 שלשות או יותר במשחק אחד, בניצחון של לוס אנג'לס 118-114 על שארלוט.",
-  "ts": 1795009425.8247948
  },
  "Reflective Lillard advised Giannis 'grass isn't always greener' before Heat trade": {
   "he": "לילארד, שהיה במצב רוח רפלקטיבי, ייעץ לג'יאניס 'הדשא לא תמיד ירוק יותר' לפני העברת הטרייד למיאמי היט",
@@ -330,6 +322,10 @@
  "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react.": {
   "he": "סטיב אלכסנדר בוחן שלושה שחקנים בעלייה ושלושה שחקנים בירידה, וכיצד מנהלי פנטזי צריכים להגיב.",
   "ts": 1795487327.6774652
+ },
+ "The 2023 NBA champs are off to a slow start after not making any big changes in the offseason, and Nikola Jokic could opt out of his contract this summer.": {
+  "he": "אלופי ה-NBA לשנת 2023 פתחו את העונה באיטיות לאחר שלא ביצעו שינויים גדולים בפגרה, וניקולה יוקיץ' עשוי לבחור שלא להמשיך את החוזה שלו בקיץ הקרוב.",
+  "ts": 1796227244.4199028
  },
  "The Grizzlies' hot start, Thunder's injuries and prominent veteran players struggling are some of the early surprises this season.": {
   "he": "הפתיחה החמה של הגריזליס, הפציעות של הת'אנדר והמאבק של שחקנים ותיקים בולטים הם חלק מההפתעות הראשונות של העונה הזו.",
@@ -419,6 +415,10 @@
   "he": "טייריס האליברטון חוזר בניצחון של הפייסרס, קולע 12 נקודות ב-15 דקות",
   "ts": 1796181548.8337004
  },
+ "Tyrese Haliburton returns, plays 1st half of Pacers' win vs. Cavs": {
+  "he": "טייריס האליברטון חוזר, משחק במחצית הראשונה של הניצחון של הפייסרס על הקאבס",
+  "ts": 1796227245.1883779
+ },
  "Veteran guard Gabe Vincent signs deal with Kings": {
   "he": "הגארד הוותיק גייב וינסנט חותם על חוזה עם הקינגס",
   "ts": 1795487324.98591
@@ -490,6 +490,10 @@
  "— Giannis Antetokounmpo had 22 points and a career-high 23 rebounds, Bam Adebayo scored 25 points and the Miami Heat ended the New York Knicks' six-game winning streak and NBA Cup title reign with a 108-105 victory Friday night.": {
   "he": "— יאניס אנטטוקונמפו קלע 22 נקודות וקבע שיא קריירה של 23 ריבאונדים, באם אדבאיו קלע 25 נקודות ומיאמי היט שמו קץ לרצף הניצחונות של ניו יורק ניקס, שכלל שישה משחקים, ולשלטון שלהם בתואר גביע ה-NBA עם ניצחון 108-105 ביום שישי בערב.",
   "ts": 1795853767.0178175
+ },
+ "— Giannis Antetokounmpo had 27 points and a tiebreaking score with 54 seconds left, Klay Thompson made seven 3-pointers to move to the brink of some NBA history, and the Miami Heat held off the Atlanta Hawks 105-100 on Tuesday night.": {
+  "he": "— יאניס אנטטוקונמפו קלע 27 נקודות וסל שקבע שוויון 54 שניות לפני סיום המשחק, קליי תומפסון קלע שבע שלשות בדרך להישג היסטורי ב-NBA, ומיאמי היט ניצחה את אטלנטה הוקס בתוצאה 105-100 ביום שלישי בלילה.",
+  "ts": 1796227248.0606694
  },
  "— Jaden McDaniels had 32 points and 10 rebounds, LaMelo Ball added 19 points before leaving with an ankle injury and the Minnesota Timberwolves improved to 3-0 in NBA Cup play with a 113-106 win over the Oklahoma City Thunder on Wednesday night.": {
   "he": "— ג'יידן מקדניאלס קלע 32 נקודות ולקח 10 ריבאונדים, לאמלו בול הוסיף 19 נקודות לפני שעזב עקב פציעה בקרסול, ומינסוטה טימברוולבס שיפרה את מאזנה ל-3-0 במשחקי גביע ה-NBA עם ניצחון 113-106 על אוקלהומה סיטי ת'אנדר ביום רביעי בלילה.",
