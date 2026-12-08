@@ -63,10 +63,6 @@
   "he": "אריק מודי חושב שדז'ונטה מארי ירוויח מהטרייד, אבל לגבי ג'יילן גרין עדיין לא ברור.",
   "ts": 1796329844.4653072
  },
- "Fantasy risers and fallers: Trade Davion Mitchell? Move on from De'Aaron Fox?": {
-  "he": "עליות וירידות בפנטזי: לסחור בדביון מיטשל? להמשיך הלאה מד'ארון פוקס?",
-  "ts": 1795487326.752266
- },
  "Five NBA blockbuster trades that shouldn't wait for February": {
   "he": "חמש עסקאות ענק ב-NBA שלא צריכות לחכות לפברואר",
   "ts": 1796168143.8050227
@@ -87,17 +83,9 @@
   "he": "גולדן סטייט החליטה שסטף קרי לא ישחק בשלושת המשחקים הבאים, והאריכה את היעדרותו עקב קרע בשריר האלכסוני שסבל ממנו מוקדם יותר החודש, תוך שהיא מציינת שהוא מתקדם בהחלמה.",
   "ts": 1795833286.660814
  },
- "Grizzlies rookie forward Cameron Boozer has a sprained right ankle that will sideline him for at least a month.": {
-  "he": "לחלוץ הרוקי של הגריזליס, קמרון ביוזר, יש נקע בקרסול ימין שישבית אותו למשך חודש לפחות.",
-  "ts": 1795487324.293366
- },
- "Grizzlies' Cameron Boozer (ankle) to be reevaluated in 4 weeks": {
-  "he": "מצבו של קמרון בוזר מהגריזליס (קרסול) ייבדק מחדש בעוד 4 שבועות",
-  "ts": 1795487323.3117278
- },
- "Guard Gabe Vincent signed a deal with the Sacramento Kings to fill their 15th roster spot, it was announced on Monday.": {
-  "he": "הגארד גייב וינסנט חתם על חוזה עם סקרמנטו קינגס כדי למלא את המקום ה-15 בסגל שלהם, כך הוכרז ביום שני.",
-  "ts": 1795487325.9589567
+ "Heat rule Giannis Antetokounmpo out, lose Klay Thompson to rolled ankle": {
+  "he": "ההיט מאבדים את יאניס אנטטוקונמפו, ומאבדים את קליי תומפסון בגלל נקע בקרסול",
+  "ts": 1796704304.6696203
  },
  "In hopes of limiting injuries, Adam Silver 'open-minded' to shortening NBA games": {
   "he": "בתקווה להגביל את הפציעות, אדם סילבר 'בעל ראש פתוח' לגבי קיצור משחקי ה-NBA",
@@ -195,10 +183,6 @@
   "he": "מילון מונחים של עסקאות ב-NBA: טרייד, שחקנים חופשיים, הארכה, מונחים בהסכם הקיבוצי שיש להכיר",
   "ts": 1796168145.3202987
  },
- "Nets guard Nolan Traore has been diagnosed with a right hamstring strain and will be reevaluated in eight to 10 weeks, the team announced Monday.": {
-  "he": "לקלע של הנטס, נולאן טראורה, אובחן מתיחה בשריר האחורי של הרגל הימנית, והוא יעבור הערכה מחודשת בעוד שמונה עד עשרה שבועות, הודיעה הקבוצה ביום שני.",
-  "ts": 1795487328.7695026
- },
  "New York Knicks center Karl-Anthony Towns will miss Wednesday night's game against the Milwaukee Bucks because of right Achilles soreness.": {
   "he": "הסנטר של ניו יורק ניקס, קארל-אנתוני טאונס, יחמיץ את המשחק ביום רביעי בערב נגד מילווקי באקס בגלל כאבים בגיד אכילס הימני.",
   "ts": 1796266423.6318712
@@ -255,6 +239,18 @@
   "he": "מנהל סקרמנטו הכללי, סקוט פרי, פיטר את המאמן דאג כריסטי בעקבות הפתיחה הגרועה ביותר של קינגס לעונת ה-NBA.",
   "ts": 1796359290.6891904
  },
+ "Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets": {
+  "he": "סקוטה ברנס משווה את שיא הראפטורס עם 54 נקודות, שיא הקריירה שלו, בניצחון 117-111 על ההורנטס",
+  "ts": 1796704302.956028
+ },
+ "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.": {
+  "he": "סקוטי בארנס השווה את שיא הקבוצה של הראפטורס עם 54 נקודות, ועזר לטורונטו לנצח את ההורנטס ביום שני בערב.",
+  "ts": 1796704300.6531575
+ },
+ "Scottie Barnes ties Raptors' record with 54 points in win": {
+  "he": "סקוטי בארנס משווה את שיא הרפטורס עם 54 נקודות בניצחון",
+  "ts": 1796704299.6863086
+ },
  "Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray": {
   "he": "מקורות: הסאנס מעבירים את ג'יילן גרין לפליקנס תמורת דז'ונטה מארי",
   "ts": 1796329845.0810554
@@ -271,13 +267,13 @@
   "he": "סטפן קרי חוזר לאימונים של הווריורס לקראת חזרתו למגרש",
   "ts": 1796424040.2836168
  },
+ "Stephen Curry scores 47 in his return from injury and the Warriors hold off the Pelicans 120-119": {
+  "he": "סטפן קרי קולע 47 נקודות בחזרתו מפציעה והווריורס מנצחים את הפליקנס 120-119",
+  "ts": 1796704301.4430647
+ },
  "Stephen Curry was back at practice with the Warriors on Friday as he targets next week to make his return from a torn right oblique muscle.": {
   "he": "סטפן קרי חזר להתאמן עם הווריורס ביום שישי, כשהוא מכוון לשבוע הבא כדי לחזור אחרי קרע בשריר האלכסוני הימני.",
   "ts": 1796424041.2483497
- },
- "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react.": {
-  "he": "סטיב אלכסנדר בוחן שלושה שחקנים בעלייה ושלושה שחקנים בירידה, וכיצד מנהלי פנטזי צריכים להגיב.",
-  "ts": 1795487327.6774652
  },
  "The 2023 NBA champs are off to a slow start after not making any big changes in the offseason, and Nikola Jokic could opt out of his contract this summer.": {
   "he": "אלופי ה-NBA לשנת 2023 פתחו את העונה באיטיות לאחר שלא ביצעו שינויים גדולים בפגרה, וניקולה יוקיץ' עשוי לבחור שלא להמשיך את החוזה שלו בקיץ הקרוב.",
@@ -286,6 +282,10 @@
  "The Grizzlies' hot start, Thunder's injuries and prominent veteran players struggling are some of the early surprises this season.": {
   "he": "הפתיחה החמה של הגריזליס, הפציעות של הת'אנדר והמאבק של שחקנים ותיקים בולטים הם חלק מההפתעות הראשונות של העונה הזו.",
   "ts": 1796047872.127388
+ },
+ "The Heat ruled out Giannis Antetokounmpo for Monday's 138-110 loss to the Pacers because of left toe soreness, then lost Klay Thompson during the game because of a rolled left ankle.": {
+  "he": "ההיט פסלו את יאניס אנטטוקומפו ממשחק ההפסד ביום שני 138-110 לפייסרס בגלל כאבים באצבע ברגל שמאל, ואז איבדו את קליי תומפסון במהלך המשחק בגלל נקע בקרסול שמאל.",
+  "ts": 1796704305.5903184
  },
  "The Kings, who have the NBA's worst record at 2-19, have fired head coach Doug Christie, with Mike Woodson assuming the role of interim head coach.": {
   "he": "הקינגס, בעלי המאזן הגרוע ביותר ב-NBA עם 2 ניצחונות ו-19 הפסדים, פיטרו את המאמן הראשי דאג כריסטי, ומייק וודסון ייכנס לתפקיד המאמן הראשי הזמני.",
@@ -387,10 +387,6 @@
   "he": "טייריס האליברטון חוזר, משחק במחצית הראשונה של הניצחון של הפייסרס על הקאבס",
   "ts": 1796227245.1883779
  },
- "Veteran guard Gabe Vincent signs deal with Kings": {
-  "he": "הגארד הוותיק גייב וינסנט חותם על חוזה עם הקינגס",
-  "ts": 1795487324.98591
- },
  "Victor Wembanyama's case as the NBA's greatest defensive player ever": {
   "he": "הטיעון לכך שויקטור וומבניאמה הוא השחקן ההגנתי הטוב ביותר בכל הזמנים ב-NBA",
   "ts": 1796168149.7438362
@@ -474,5 +470,13 @@
  "— Ryan Rollins scored 21 points and Kel’el Ware added 20 as the Milwaukee Bucks held on for a 132-125 victory Monday night over the San Antonio Spurs, who were missing Victor Wembanyama and Dylan Harper.": {
   "he": "— ראיין רולינס קלע 21 נקודות וקל'אל וור הוסיף 20 נקודות, כשמילווקי באקס החזיקה מעמד וניצחה בתוצאה 132-125 ביום שני בערב את סן אנטוניו ספרס, ששיחקה ללא ויקטור וומבניאמה ודילן הארפר.",
   "ts": 1796116862.615792
+ },
+ "— Scottie Barnes matched a Toronto record with 54 points and the Raptors beat Charlotte 117-11 on Monday night, handing the struggling Hornets their ninth straight road loss.": {
+  "he": "— סקוטי בארנס השווה שיא של טורונטו עם 54 נקודות, והראפטורס ניצחו את שארלוט 117-111 ביום שני בלילה, והנחיתו על ההורנטס המתקשים את ההפסד התשיעי שלהם ברציפות בחוץ.",
+  "ts": 1796704303.8879535
+ },
+ "— Stephen Curry scored 47 points in his return from a nine-game absence, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 on Monday night.": {
+  "he": "— סטפן קרי קלע 47 נקודות בחזרתו לאחר היעדרות של תשעה משחקים, וגולדן סטייט ווריורס עמדו בפני ציון וויליאמסון התוקפני וניצחו את ניו אורלינס פליקנס בתוצאה 120-119 ביום שני בלילה.",
+  "ts": 1796704302.2836554
  }
 }
