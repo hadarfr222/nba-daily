@@ -55,10 +55,6 @@
   "he": "ג'יימס הארדן מהקאבלירס לא ישחק נגד הפייסרס בגלל מחלה",
   "ts": 1796181550.4566817
  },
- "Cooper Flagg has 24 points and 12 assists as Mavericks beat Nuggets 120-101 in NBA Cup contest": {
-  "he": "קופר פלאג קלע 24 נקודות ומסר 12 אסיסטים בניצחון המאבריקס על הנאגטס בתוצאה 120-101 במשחק במסגרת גביע ה-NBA",
-  "ts": 1795597081.2398818
- },
  "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win": {
   "he": "קארי, \"האוצר הלאומי\", חוזר אחרי היעדרות של 9 משחקים, קולע 47 בניצחון הווריורס",
   "ts": 1796712202.5049098
@@ -239,6 +235,10 @@
   "he": "ג'יילן דיורן מהפיסטונס נקע את הקרסול בזמן שיקום מפציעה בשריר הירך האחורי, וייעדר עוד שבוע",
   "ts": 1796266426.2183015
  },
+ "Players, coaches and league insiders offer their thoughts on the early-season injury onslaught that has impacted the NBA for years.": {
+  "he": "שחקנים, מאמנים ואנשי פנים בליגה מציגים את דעתם על גל הפציעות בתחילת העונה שמשפיע על ה-NBA כבר שנים.",
+  "ts": 1796841886.1507595
+ },
  "Portland Trail Blazers scoring leader Deni Avdija left Sunday against the New Orleans Pelicans with a leg injury.": {
   "he": "דני אבדיה, מלך הסלים של פורטלנד טרייל בלייזרס, עזב את המשחק ביום ראשון נגד ניו אורלינס פליקנס עם פציעה ברגל.",
   "ts": 1796003581.672214
@@ -283,9 +283,17 @@
   "he": "הגארד של הספרס, דילן הארפר, נפצע בקרסול ימין ברבע הראשון של חצי גמר גביע ה-NBA ביום שלישי בערב נגד הגריזליס, והושבת לשארית המשחק.",
   "ts": 1796791177.7213876
  },
+ "Spurs guard Dylan Harper injured his right ankle in the first quarter of Tuesday night's NBA Cup semifinal against the Grizzlies and was ruled out. Forward Keldon Johnson also sustained a right hamstring injury in the fourth quarter.": {
+  "he": "הגארד של הספרס, דילן הארפר, נפצע בקרסול ימין ברבע הראשון של חצי גמר גביע ה-NBA ביום שלישי בערב נגד הגריזליס והושבת. גם הפורוורד קלדון ג'ונסון סבל מפציעה בשריר הירך האחורי הימני ברבע הרביעי.",
+  "ts": 1796841888.1488686
+ },
  "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury": {
   "he": "דילן הארפר מספרס לא ישחק בחצי גמר גביע ה-NBA עקב פציעה בקרסול",
   "ts": 1796791176.6371899
+ },
+ "Spurs' Dylan Harper, Keldon Johnson exit NBA Cup semifinal win with injuries": {
+  "he": "דילן הארפר וקלדון ג'ונסון מספרס ניצחו בחצי גמר גביע ה-NBA וסיימו את המשחק עם פציעות",
+  "ts": 1796841887.04962
  },
  "Stephen Curry back at Warriors practice as he nears return": {
   "he": "סטפן קרי חוזר לאימונים של הווריורס לקראת חזרתו למגרש",
@@ -443,6 +451,10 @@
   "he": "מה הלייקרס צריכים מהשחקן מספר 2 שלהם, שכעת אין עליו עוררין: אוסטין ריבס",
   "ts": 1796651918.288934
  },
+ "What to make of the early-season NBA injury wave: Theories, potential solutions": {
+  "he": "מה אפשר להסיק מגלי הפציעות בתחילת העונה ב-NBA: תיאוריות, פתרונות אפשריים",
+  "ts": 1796841885.1673646
+ },
  "Which NBA players have the most triple-doubles of all time?": {
   "he": "לאילו שחקני NBA יש הכי הרבה טריפל-דאבלים בכל הזמנים?",
   "ts": 1796651920.1431444
@@ -474,10 +486,6 @@
  "Wizards prez cites lack of effort, accountability as reason for coaching change": {
   "he": "נשיא הוויזארדס מציין חוסר מאמץ ואחריות כסיבה לשינוי המאמן",
   "ts": 1795999005.6662598
- },
- "— Cooper Flagg scored 24 points and tied a career-high with 12 assists as the Dallas Mavericks beat the Denver Nuggets 120-101 on Tuesday night, moving into the driver's seat to win their NBA Cup group.": {
-  "he": "— קופר פלאג קלע 24 נקודות והשווה את שיא הקריירה שלו עם 12 אסיסטים, כשדאלאס מאבריקס ניצחה את דנוור נאגטס בתוצאה 120-101 ביום שלישי בלילה, ועברה למקום הראשון בדרך לזכייה בבית שלה בגביע ה-NBA.",
-  "ts": 1795597082.6063495
  },
  "— Giannis Antetokounmpo had 22 points and a career-high 23 rebounds, Bam Adebayo scored 25 points and the Miami Heat ended the New York Knicks' six-game winning streak and NBA Cup title reign with a 108-105 victory Friday night.": {
   "he": "— יאניס אנטטוקונמפו קלע 22 נקודות וקבע שיא קריירה של 23 ריבאונדים, באם אדבאיו קלע 25 נקודות ומיאמי היט שמו קץ לרצף הניצחונות של ניו יורק ניקס, שכלל שישה משחקים, ולשלטון שלהם בתואר גביע ה-NBA עם ניצחון 108-105 ביום שישי בערב.",
