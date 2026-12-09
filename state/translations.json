@@ -91,6 +91,10 @@
   "he": "גולדן סטייט החליטה שסטף קרי לא ישחק בשלושת המשחקים הבאים, והאריכה את היעדרותו עקב קרע בשריר האלכסוני שסבל ממנו מוקדם יותר החודש, תוך שהיא מציינת שהוא מתקדם בהחלמה.",
   "ts": 1795833286.660814
  },
+ "Grizzlies without Ty Jerome, Jerami Grant in NBA Cup semifinal vs. Spurs": {
+  "he": "הגריזליס ללא טיי ג'רום, ג'רמי גרנט בחצי גמר גביע ה-NBA נגד הספרס",
+  "ts": 1796791178.4363174
+ },
  "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs": {
   "he": "קלע הסל המוביל של הגריזליס, טיי ג'רום (שריר הירך האחורי), יחמיץ את חצי הגמר של גביע ה-NBA נגד הספרס",
   "ts": 1796756164.6717834
@@ -110,10 +114,6 @@
  "Ja Morant returned against the New Orleans Pelicans on Sunday after missing nearly a month because of a Grade 2 left hamstring strain, scoring 14 points in the fourth quarter to help the Trail Blazers to a 122-109 comeback win.": {
   "he": "ג'ה מוראנט חזר לשחק נגד ניו אורלינס פליקנס ביום ראשון לאחר שהחמיץ כמעט חודש בגלל מתיחה בדרגה 2 בשריר האחורי של הרגל השמאלית, וקלע 14 נקודות ברבע הרביעי כדי לעזור לטרייל בלייזרס להשיג ניצחון קאמבק בתוצאה 122-109.",
   "ts": 1796047875.8265371
- },
- "Jalen Duren to begin rehab assignment in next step to return from injury": {
-  "he": "ג'יילן דיורן יתחיל את תוכנית השיקום כצעד הבא בדרכו לחזור מפציעה",
-  "ts": 1795564774.7953436
  },
  "Jaylen Brown exited Philadelphia's NBA Cup game Wednesday night against Miami and was ruled out because of left hamstring tightness.": {
   "he": "ג'יילן בראון עזב את משחק גביע ה-NBA של פילדלפיה ביום רביעי בערב נגד מיאמי והושבת עקב מתיחה בשריר הירך האחורי השמאלי.",
@@ -175,13 +175,17 @@
   "he": "בדיקת MRI בשריר האחורי של הירך השמאלית של כוכב ה-76ers ג'יילן בראון לא הראתה פציעה חדשה",
   "ts": 1795833287.5066693
  },
+ "Memphis Grizzlies guard Ty Jerome and forward Jerami Grant will miss Tuesday's NBA Cup semifinal against the San Antonio Spurs, the team announced.": {
+  "he": "הקבוצה הודיעה כי הגארד של ממפיס גריזליס, טיי ג'רום, והפורוורד ג'רמי גרנט יפספסו את חצי גמר גביע ה-NBA ביום שלישי נגד סן אנטוניו ספרס.",
+  "ts": 1796791179.2907317
+ },
  "Mike Brown wants more consistency on offense after Knicks lose close one to Heat": {
   "he": "מייק בראון רוצה יותר עקביות בהתקפה אחרי שהניקס הפסידו במשחק צמוד להיט",
   "ts": 1795853763.3316557
  },
  "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season": {
-  "he": "הבאז של ה-NBA: העדכונים האחרונים בנושא טריידים, חדשות, שינויים בסגלים ומידע לעונת 2026-2027",
-  "ts": 1795564776.425791
+  "he": "הבאז של ה-NBA: העדכונים האחרונים בנושא טריידים, חדשות, שינויים בסגלים ומידע על עונת 2026-2027",
+  "ts": 1796791180.053841
  },
  "NBA commissioner Adam Silver told ESPN on Monday that he's \"open-minded\" about shortening the length of games in hopes of reducing the amount of injuries to star players, but questions remain about how it would take place.": {
   "he": "נציב ה-NBA, אדם סילבר, אמר ל-ESPN ביום שני שהוא \"בעל ראש פתוח\" לגבי קיצור משך המשחקים בתקווה להפחית את כמות הפציעות של שחקני הכוכבים, אבל עדיין יש שאלות לגבי האופן שבו זה יקרה.",
@@ -222,10 +226,6 @@
  "Pacers' Quenton Jackson out 10-12 weeks with foot fracture": {
   "he": "קוונטון ג'קסון מהפייסרס ייעדר 10–12 שבועות עקב שבר בכף הרגל",
   "ts": 1796424041.971596
- },
- "Pistons center Jalen Duren has taken a significant step toward returning from injury, practicing with the team Tuesday.": {
-  "he": "ג'יילן דיורן, הסנטר של הפיסטונס, עשה צעד משמעותי לקראת חזרה מפציעה, והתאמן עם הקבוצה ביום שלישי.",
-  "ts": 1795564775.5960152
  },
  "Pistons guard Cade Cunningham will miss Saturday night's NBA Cup game against the Celtics because of right knee tendinopathy.": {
   "he": "הגארד של הפיסטונס, קייד קנינגהאם, יחמיץ את משחק גביע ה-NBA בשבת בערב נגד הסלטיקס בגלל טנדינופתיה בברך ימין.",
@@ -279,9 +279,13 @@
   "he": "מקורות: הנהלת הוויזארדס כינתה את השחקנים רכים שבוע לפני פיטוריו של קיף",
   "ts": 1796116866.7631662
  },
- "Sources: Wolves' Donte DiVincenzo eyes New Year's for season debut": {
-  "he": "מקורות: דונטה די-וינצ'נזו מוולבס מצפה לתחילת העונה שלו בראש השנה",
-  "ts": 1795564777.2243512
+ "Spurs guard Dylan Harper injured his right ankle in the first quarter of Tuesday night's NBA Cup semifinal against the Grizzlies and was ruled out for the remainder of the game.": {
+  "he": "הגארד של הספרס, דילן הארפר, נפצע בקרסול ימין ברבע הראשון של חצי גמר גביע ה-NBA ביום שלישי בערב נגד הגריזליס, והושבת לשארית המשחק.",
+  "ts": 1796791177.7213876
+ },
+ "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury": {
+  "he": "דילן הארפר מספרס לא ישחק בחצי גמר גביע ה-NBA עקב פציעה בקרסול",
+  "ts": 1796791176.6371899
  },
  "Stephen Curry back at Warriors practice as he nears return": {
   "he": "סטפן קרי חוזר לאימונים של הווריורס לקראת חזרתו למגרש",
@@ -346,10 +350,6 @@
  "The Timberwolves ruled out LaMelo Ball for his third consecutive game due to a left ankle sprain ahead of Tuesday's matchup against the Trail Blazers.": {
   "he": "הטימברוולבס פסלו את לאמלו בול ממשחק השלישי ברציפות שלו עקב נקע בקרסול שמאל לקראת המשחק ביום שלישי נגד הטרייל בלייזרס.",
   "ts": 1796116866.0750892
- },
- "The Timberwolves said Donte DiVincenzo has been cleared for basketball activities after Achilles surgery.": {
-  "he": "הטימברוולבס הודיעו שדונטה די-וינצ'נזו קיבל אישור לחזור לפעילות כדורסל לאחר ניתוח בגיד אכילס.",
-  "ts": 1795564778.0564482
  },
  "The Washington Wizards fired head coach Brian Keefe following a blowout loss to the Magic. He ends his tenure 50-173 across four seasons.": {
   "he": "וושינגטון וויזארדס פיטרו את המאמן הראשי בריאן קיף בעקבות תבוסה מוחצת למג'יק. הוא מסיים את כהונתו עם מאזן של 50 ניצחונות מול 173 הפסדים לאורך ארבע עונות.",
