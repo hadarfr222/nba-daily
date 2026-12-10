@@ -3,21 +3,9 @@
   "he": "הסנטר של ה-76ers, ג'ואל אמביד, הודה ביום שישי שהעונות שבהן סבל מפציעות בחנו את אהבתו לכדורסל \"במהלך השנתיים האחרונות\".",
   "ts": 1796424044.4870467
  },
- "76ers center Joel Embiid will miss Wednesday night's game against the Heat with an illness.": {
-  "he": "הסנטר של ה-76ers, ג'ואל אמביד, יחמיץ את משחק יום רביעי בערב נגד ההיט עקב מחלה.",
-  "ts": 1795661067.3108718
- },
  "76ers coach Nick Nurse dismissed the narrative that center Joel Embiid has been avoiding matchups against Nuggets center Nikola Jokic ahead of Wednesday night's game versus Denver.": {
   "he": "מאמן ה-76ers, ניק נרס, דחה את הטענה שלפיה הסנטר ג'ואל אמביד נמנע ממפגשים מול הסנטר של הנאגטס, ניקולה יוקיץ', לקראת המשחק של יום רביעי בערב מול דנוור.",
   "ts": 1796168147.9959998
- },
- "76ers' Jaylen Brown exits with recurrence of hamstring issue": {
-  "he": "ג'יילן בראון מה-76ers יוצא מהמשחק עקב הישנות בעיית שריר הירך האחורי",
-  "ts": 1795661064.9059198
- },
- "76ers' Joel Embiid out vs. Heat, misses second straight game due to illness": {
-  "he": "ג'ואל אמביד מה-76ers לא ישחק נגד ההיט, יחמיץ משחק שני ברציפות עקב מחלה",
-  "ts": 1795661066.6094637
  },
  "76ers' Joel Embiid: Injury-plagued seasons tested his love for basketball": {
   "he": "ג'ואל אמביד מה-76ers: עונות רצופות פציעות בחנו את אהבתו לכדורסל",
@@ -110,10 +98,6 @@
  "Ja Morant returned against the New Orleans Pelicans on Sunday after missing nearly a month because of a Grade 2 left hamstring strain, scoring 14 points in the fourth quarter to help the Trail Blazers to a 122-109 comeback win.": {
   "he": "ג'ה מוראנט חזר לשחק נגד ניו אורלינס פליקנס ביום ראשון לאחר שהחמיץ כמעט חודש בגלל מתיחה בדרגה 2 בשריר האחורי של הרגל השמאלית, וקלע 14 נקודות ברבע הרביעי כדי לעזור לטרייל בלייזרס להשיג ניצחון קאמבק בתוצאה 122-109.",
   "ts": 1796047875.8265371
- },
- "Jaylen Brown exited Philadelphia's NBA Cup game Wednesday night against Miami and was ruled out because of left hamstring tightness.": {
-  "he": "ג'יילן בראון עזב את משחק גביע ה-NBA של פילדלפיה ביום רביעי בערב נגד מיאמי והושבת עקב מתיחה בשריר הירך האחורי השמאלי.",
-  "ts": 1795661065.8916032
  },
  "Jaylen Brown exited the 76ers' NBA Cup game against the Heat and was ruled out because of left hamstring tightness.": {
   "he": "ג'יילן בראון עזב את משחק גביע ה-NBA של ה-76ers נגד ההיט והושבת בגלל מתיחה בשריר הירך האחורי השמאלי.",
@@ -311,6 +295,10 @@
   "he": "סטיבן קרי, שחזר אחרי היעדרות של תשעה משחקים עקב קרע בשריר האלכסוני הימני, קלע 47 נקודות ביום שני בערב, וגולדן סטייט ווריורס עמדו מול ציון וויליאמסון התוקפני וניו אורלינס פליקנס וניצחו אותם בתוצאה 120-119 בסמודי קינג סנטר.",
   "ts": 1796712204.9209003
  },
+ "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA": {
+  "he": "השעיות, מעצרים ואסרות: שערוריות הימורים בספורט מאז ביטול חוק PASPA",
+  "ts": 1796892451.1410537
+ },
  "The 2023 NBA champs are off to a slow start after not making any big changes in the offseason, and Nikola Jokic could opt out of his contract this summer.": {
   "he": "אלופי ה-NBA לשנת 2023 פתחו את העונה באיטיות לאחר שלא ביצעו שינויים גדולים בפגרה, וניקולה יוקיץ' עשוי לבחור שלא להמשיך את החוזה שלו בקיץ הקרוב.",
   "ts": 1796227244.4199028
@@ -402,6 +390,10 @@
  "Timberwolves' LaMelo Ball limps off vs. OKC after hurting left ankle": {
   "he": "לאמלו בול מהטימברוולבס צולע החוצה במשחק נגד אוקלהומה סיטי ת'אנדר לאחר שפצע את הקרסול השמאלי שלו",
   "ts": 1795704645.658763
+ },
+ "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.": {
+  "he": "מעקב אחר השערוריות האחרונות והבולטות מאז שבית המשפט העליון ביטל את האיסור על הימורים בספורט.",
+  "ts": 1796892452.0165312
  },
  "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.": {
   "he": "הגארד של הטריל בלייזרס, ג'ה מוראנט, חזר למגרש נגד הפליקנס ביום ראשון לאחר שהחמיץ כמעט חודש בגלל מתיחה בשריר הירך האחורי.",
