@@ -35,6 +35,10 @@
   "he": "אבדיה, הקלע המוביל של הבלייזרס, סובל מחבלה בשריר הארבע-ראשי בניצחון",
   "ts": 1796047874.7160754
  },
+ "Bones Hyland scores 28 points, leading the Timberwolves past the Suns 131-119": {
+  "he": "בונס היילנד קולע 28 נקודות, מוביל את הטימברוולבס לניצחון על הסאנס 131-119",
+  "ts": 1797150499.1724534
+ },
  "Both of the Warriors' injured wings, Jimmy Butler and Moses Moody, are advancing to the later stages of their rehab process.": {
   "he": "שני הכנפיים הפצועים של הווריורס, ג'ימי באטלר ומואיז מודי, מתקדמים לשלבים המאוחרים יותר של תהליך השיקום שלהם.",
   "ts": 1796975059.2458212
@@ -87,10 +91,6 @@
   "he": "חמש עסקאות ענק ב-NBA שלא צריכות לחכות לפברואר",
   "ts": 1796168143.8050227
  },
- "G League bans Felix Okpara 5 games for punching ex-lottery pick Rob Dillingham": {
-  "he": "ליגת הפיתוח של ה-NBA מרחיקה את פליקס אוקפארה ל-5 משחקים בגין אגרוף שנתן לבחירת הלוטרי לשעבר רוב דילינגהאם",
-  "ts": 1795914629.041304
- },
  "Giannis Antetokounmpo, Klay Thompson both score 27, lift Heat past Hawks 105-100": {
   "he": "יאניס אנטטוקונמפו וקליי תומפסון קולעים 27 נקודות כל אחד, ומעניקים ל-Heat ניצחון על ה-Hawks בתוצאה 105-100",
   "ts": 1796227246.4039795
@@ -110,6 +110,10 @@
  "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs": {
   "he": "קלע הסל המוביל של הגריזליס, טיי ג'רום (שריר הירך האחורי), יחמיץ את חצי הגמר של גביע ה-NBA נגד הספרס",
   "ts": 1796756164.6717834
+ },
+ "Hawks' Jalen Johnson hurts left ankle, exits vs. Blazers": {
+  "he": "ג'יילן ג'ונסון מהוקס נפצע בקרסול שמאל, ויוצא מהמשחק נגד הבלייזרס",
+  "ts": 1797150497.653672
  },
  "Heat rule Giannis Antetokounmpo out, lose Klay Thompson to rolled ankle": {
   "he": "ההיט מאבדים את יאניס אנטטוקונמפו, ומאבדים את קליי תומפסון בגלל נקע בקרסול",
@@ -135,10 +139,6 @@
   "he": "ג'ייסון טייטום, שעדיין נמצא בתחילת תהליך ההחלמה שלו מקרע בגיד אכילס, אמר שהביצועים היעילים שלו עם 27 נקודות בניצחון של בוסטון על דטרויט בגביע ה-NBA \"היו צעד גדול\".",
   "ts": 1796566507.3112886
  },
- "Kel’el Ware scores career-high 30 points as the Bucks beat the Thunder 119-111": {
-  "he": "קל'אל וור קולע 30 נקודות, שיא הקריירה שלו, והבאקס מנצחים את הת'אנדר 119-111",
-  "ts": 1795938528.2581596
- },
  "Kings GM Scott Perry cites underperformance for Doug Christie firing": {
   "he": "ה-GM של הקינגס, סקוט פרי, מציין ביצועים לקויים כסיבה לפיטוריו של דאג כריסטי",
   "ts": 1796359289.744415
@@ -158,10 +158,6 @@
  "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time": {
   "he": "קליי תומפסון עוקף את ריי אלן: המסע של הקלע המדויק למקום השלישי בכל הזמנים",
   "ts": 1796359287.9000976
- },
- "Knicks coach Mike Brown knows his team has been \"playing with fire\" by falling behind early and coming back to win late, but after Friday's defeat to the Heat, he acknowledged that isn't sustainable and wants more consistency on offense.": {
-  "he": "המאמן של הניקס, מייק בראון, יודע שהקבוצה שלו \"משחקת באש\" כשהיא מפגרת בשלב מוקדם וחוזרת לנצח בשלב מאוחר, אבל אחרי ההפסד להיט ביום שישי, הוא הודה שזה לא בר קיימא ושהוא רוצה יותר עקביות בהתקפה.",
-  "ts": 1795909898.376442
  },
  "Knicks' Karl-Anthony Towns out vs. Bucks with Achilles soreness": {
   "he": "קארל-אנתוני טאונס מהניקס לא ישחק נגד הבאקס בגלל כאבים בגיד אכילס",
@@ -303,6 +299,10 @@
   "he": "מקורות: הסאנס מעבירים את ג'יילן גרין לפליקנס תמורת דז'ונטה מארי",
   "ts": 1796329845.0810554
  },
+ "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs": {
+  "he": "מקורות: הפורוורד הוותיק טוביאס האריס עומד לערוך את הופעת הבכורה שלו העונה עבור הספארס המדולדלים",
+  "ts": 1797150495.932651
+ },
  "Sources: Wizards pres. called players soft week before Keefe's firing": {
   "he": "מקורות: הנהלת הוויזארדס כינתה את השחקנים רכים שבוע לפני פיטוריו של קיף",
   "ts": 1796116866.7631662
@@ -359,6 +359,10 @@
   "he": "הפתיחה החמה של הגריזליס, הפציעות של הת'אנדר והמאבק של שחקנים ותיקים בולטים הם חלק מההפתעות הראשונות של העונה הזו.",
   "ts": 1796047872.127388
  },
+ "The Hawks ruled Jalen Johnson out due to a left ankle injury he suffered in the first quarter of Saturday's game against the Trail Blazers.": {
+  "he": "ההוקס פסלו את ג'יילן ג'ונסון עקב פציעה בקרסול שמאל שסבל ממנה ברבע הראשון של משחק יום שבת נגד הטרייל בלייזרס.",
+  "ts": 1797150498.4281478
+ },
  "The Heat ruled out Giannis Antetokounmpo for Monday's 138-110 loss to the Pacers because of left toe soreness, then lost Klay Thompson during the game because of a rolled left ankle.": {
   "he": "ההיט פסלו את יאניס אנטטוקומפו ממשחק ההפסד ביום שני 138-110 לפייסרס בגלל כאבים באצבע ברגל שמאל, ואז איבדו את קליי תומפסון במהלך המשחק בגלל נקע בקרסול שמאל.",
   "ts": 1796704305.5903184
@@ -390,10 +394,6 @@
  "The Timberwolves ruled out LaMelo Ball for his third consecutive game due to a left ankle sprain ahead of Tuesday's matchup against the Trail Blazers.": {
   "he": "הטימברוולבס פסלו את לאמלו בול ממשחק השלישי ברציפות שלו עקב נקע בקרסול שמאל לקראת המשחק ביום שלישי נגד הטרייל בלייזרס.",
   "ts": 1796116866.0750892
- },
- "The Washington Wizards fired head coach Brian Keefe following a blowout loss to the Magic. He ends his tenure 50-173 across four seasons.": {
-  "he": "וושינגטון וויזארדס פיטרו את המאמן הראשי בריאן קיף בעקבות תבוסה מוחצת למג'יק. הוא מסיים את כהונתו עם מאזן של 50 ניצחונות מול 173 הפסדים לאורך ארבע עונות.",
-  "ts": 1795938527.3587794
  },
  "The Wizards fired coach Brian Keefe following a blowout loss to the Magic. He ends his tenure 50-173 across four seasons.": {
   "he": "הוויזארדס פיטרו את המאמן בריאן קיף בעקבות תבוסה מוחצת למג'יק. הוא מסיים את כהונתו עם מאזן של 50 ניצחונות מול 173 הפסדים לאורך ארבע עונות.",
@@ -427,6 +427,10 @@
   "he": "הטימברוולבס משאירים את לאמלו בול (קרסול) מחוץ למשחק השלישי ברציפות",
   "ts": 1796116865.285031
  },
+ "Tobias Harris is expected to make his Spurs debut Sunday against the Clippers after missing the start of the season because of a strained left calf, sources told ESPN.": {
+  "he": "לפי מקורות שסיפרו ל-ESPN, טוביאס האריס צפוי לערוך את הופעת הבכורה שלו בספרס ביום ראשון נגד הקליפרס, לאחר שהחמיץ את פתיחת העונה בגלל מתיחה בשריר התאומים השמאלי.",
+  "ts": 1797150496.9674501
+ },
  "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.": {
   "he": "מעקב אחר השערוריות האחרונות והבולטות מאז שבית המשפט העליון ביטל את האיסור על הימורים בספורט.",
   "ts": 1796892452.0165312
@@ -459,6 +463,10 @@
   "he": "הטיעון לכך שויקטור וומבניאמה הוא השחקן ההגנתי הטוב ביותר בכל הזמנים ב-NBA",
   "ts": 1796168149.7438362
  },
+ "Wagner scores 18 before sprained left ankle as Magic send 76ers to 3rd straight loss, 118-100": {
+  "he": "ואגנר קולע 18 נקודות לפני שנקע את הקרסול השמאלי, והמג'יק גורמים ל-76ers לספוג הפסד שלישי ברציפות, 118-100",
+  "ts": 1797150503.0677812
+ },
  "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.": {
   "he": "כוכב הווריורס, סטפן קרי, שהושבת עקב קרע בשריר האלכסוני, אמר ביום ראשון שהוא מכוון לחזור למשחק ב-7 בדצמבר בניו אורלינס, ואם לא אז, אז ב-10 בדצמבר בבית נגד דנוור.",
   "ts": 1796047873.9047182
@@ -474,10 +482,6 @@
  "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury": {
   "he": "סטפן קרי מווריורס מכוון לחזור ב-7 או ב-10 בדצמבר מפציעה בשריר האלכסוני",
   "ts": 1796047872.9650278
- },
- "Washington Wizards rookie Felix Okpara was suspended five games for throwing a punch that \"made significant contact with the face\" of former Hornets guard Rob Dillingham during a G League game.": {
-  "he": "השחקן המתחיל של וושינגטון וויזארדס, פליקס אוקפארה, הושעה מחמישה משחקים בגין נחיתת אגרוף ש\"פגע באופן משמעותי בפניו\" של הגארד לשעבר של ההורנטס, רוב דילינגהאם, במהלך משחק בליגת הפיתוח.",
-  "ts": 1795914630.1821976
  },
  "We determine the on-court impact, financial implications and beyond as the league barrels toward the Feb. 11 trade deadline.": {
   "he": "אנחנו קובעים את ההשפעה על המגרש, את ההשלכות הכספיות ואת ההשלכות הנוספות בזמן שהליגה מתקרבת לתאריך היעד להעברות ב-11 בפברואר.",
@@ -515,10 +519,6 @@
   "he": "הוויזארדס מפטרים את המאמן בריאן קיף לאחר ההפסד המוחץ האחרון",
   "ts": 1795960813.8381093
  },
- "Wizards fire head coach Brian Keefe after latest blowout loss": {
-  "he": "הוויזארדס מפטרים את המאמן הראשי בריאן קיף לאחר ההפסד המוחץ האחרון",
-  "ts": 1795938526.512421
- },
  "Wizards president Michael Winger called out coaches and players -- including Anthony Davis and Trae Young -- at shootaround one week before the team's decision to fire coach Brian Keefe.": {
   "he": "מייקל וינגר, נשיא הוויזארדס, קרא למאמנים ולשחקנים – כולל אנתוני דייוויס וטריי יאנג – להתייצב לאימון קליעות שבוע לפני שהקבוצה החליטה לפטר את המאמן בריאן קיף.",
   "ts": 1796116867.7628024
@@ -531,13 +531,25 @@
   "he": "נשיא הוויזארדס מציין חוסר מאמץ ואחריות כסיבה לשינוי המאמן",
   "ts": 1795999005.6662598
  },
+ "Yaxel Lendeborg scores 27, Stephen Curry 24 as Warriors roll to 116-106 win over slumping Cavaliers": {
+  "he": "יאקסל לנדבורג קולע 27 נקודות, סטפן קרי 24 נקודות, והווריורס משיגים ניצחון 116-106 על הקאבלירס שנמצאים במשבר",
+  "ts": 1797150500.926638
+ },
+ "— Bones Hyland scored 28 points, Zyon Pullin added a career-high 25 and the Minnesota Timberwolves never trailed in a 131-119 victory over the Phoenix Suns on Saturday night.": {
+  "he": "— בונס היילנד קלע 28 נקודות, זיאון פולין הוסיף 25 נקודות, שיא בקריירה שלו, ומינסוטה טימברוולבס לא פיגרו אף פעם בדרך לניצחון 131-119 על פיניקס סאנס בשבת בלילה.",
+  "ts": 1797150500.150648
+ },
+ "— Franz Wagner scored 18 points before leaving with a sprained left ankle, Jalen Suggs had 22 points and the Orlando Magic beat Philadelphia 118-100 on Saturday night, a season-high third straight loss for the 76ers.": {
+  "he": "— פרנץ ואגנר קלע 18 נקודות לפני שעזב עם נקע בקרסול שמאל, ג'יילן סאגס קלע 22 נקודות ואורלנדו מג'יק ניצחה את פילדלפיה 118-100 בשבת בלילה, ההפסד השלישי ברציפות של ה-76ers העונה.",
+  "ts": 1797150504.0953355
+ },
  "— Giannis Antetokounmpo had 27 points and a tiebreaking score with 54 seconds left, Klay Thompson made seven 3-pointers to move to the brink of some NBA history, and the Miami Heat held off the Atlanta Hawks 105-100 on Tuesday night.": {
   "he": "— יאניס אנטטוקונמפו קלע 27 נקודות וסל שקבע שוויון 54 שניות לפני סיום המשחק, קליי תומפסון קלע שבע שלשות בדרך להישג היסטורי ב-NBA, ומיאמי היט ניצחה את אטלנטה הוקס בתוצאה 105-100 ביום שלישי בלילה.",
   "ts": 1796227248.0606694
  },
- "— Kel’el Ware had a career-high 30 points with 13 rebounds, Ryan Rollins had a season-high 28 points and Brayden Burries added 20 as the Milwaukee Bucks defeated the Oklahoma City Thunder 119-111 on Saturday night in a matchup of short-handed teams.": {
-  "he": "— קל'אל וור קלע 30 נקודות, שיא בקריירה שלו, עם 13 ריבאונדים, ראיין רולינס קלע 28 נקודות, שיא העונה שלו, ובריידן בוריס הוסיף 20 נקודות, כשמילווקי באקס ניצחה את אוקלהומה סיטי ת'אנדר בתוצאה 119-111 בשבת בלילה, במשחק בין שתי קבוצות עם סגל מצומצם.",
-  "ts": 1795938529.4132833
+ "— Rookie Yaxel Lendeborg scored 27, Stephen Curry added 24 in his third game back from injury and the Golden State Warriors began a five-game road trip with a 116-106 win over the slumping Cleveland Cavaliers on Saturday night.": {
+  "he": "— השחקן המתחיל יאקסל לנדבורג קלע 27 נקודות, סטפן קרי הוסיף 24 נקודות במשחק השלישי שלו מאז חזר מפציעה, וגולדן סטייט ווריורס פתחו סדרת משחקי חוץ בת חמישה משחקים עם ניצחון 116-106 על קליבלנד קאבלירס, שנמצאת בתקופה חלשה, בשבת בלילה.",
+  "ts": 1797150502.1620042
  },
  "— Ryan Rollins scored 21 points and Kel’el Ware added 20 as the Milwaukee Bucks held on for a 132-125 victory Monday night over the San Antonio Spurs, who were missing Victor Wembanyama and Dylan Harper.": {
   "he": "— ראיין רולינס קלע 21 נקודות וקל'אל וור הוסיף 20 נקודות, כשמילווקי באקס החזיקה מעמד וניצחה בתוצאה 132-125 ביום שני בערב את סן אנטוניו ספרס, ששיחקה ללא ויקטור וומבניאמה ודילן הארפר.",
