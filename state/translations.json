@@ -19,10 +19,6 @@
   "he": "בעסקה בין ברוקלין נטס לפליקנס הוחלפו שחקנים ששיחקו זה נגד זה מוקדם יותר באותו ערב.",
   "ts": 1797025626.6130846
  },
- "As Nikola Jokic's extension looms, Nuggets search for answers around their star": {
-  "he": "ככל שקרב ומתקרב מועד הארכת החוזה של ניקולה יוקיץ', הנאגטס מחפשים תשובות סביב הכוכב שלהם",
-  "ts": 1796227243.4840717
- },
  "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.": {
   "he": "ככל שעונת העברות השחקנים ב-NBA מתקרבת, העתיד של אנתוני דייוויס שוב עומד במרכז תשומת הלב. הנה כל מה ששמס שומע.",
   "ts": 1796747053.888639
@@ -86,10 +82,6 @@
  "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.": {
   "he": "לפי מסמך בית משפט, עוזר המאמן לשעבר של ה-NBA, דיימון ג'ונס, קיבל מידע על פציעות מהמאמן הראשי של הקליפרס, טיי ליו, ומכר אותו, ללא ידיעתו של ליו, להימורים.",
   "ts": 1797410746.9504097
- },
- "Giannis Antetokounmpo, Klay Thompson both score 27, lift Heat past Hawks 105-100": {
-  "he": "יאניס אנטטוקונמפו וקליי תומפסון קולעים 27 נקודות כל אחד, ומעניקים ל-Heat ניצחון על ה-Hawks בתוצאה 105-100",
-  "ts": 1796227246.4039795
  },
  "Grizzlies guard Ty Jerome has been diagnosed with a moderate right hamstring strain and will be reevaluated in three weeks, the team announced Thursday.": {
   "he": "לקלע הגריזליס, טיי ג'רום, אובחן מתיחה בינונית בשריר הירך האחורי הימני, והוא יעבור הערכה מחודשת בעוד שלושה שבועות, הודיעה הקבוצה ביום חמישי.",
@@ -167,6 +159,10 @@
   "he": "קיירי ארווינג נמצא במעקב יומיומי בעקבות שבר באגודל שמאל שלו, הודיע ביום שבת מאמן המאבריקס, דאסטי מיי.",
   "ts": 1797101082.84841
  },
+ "Kyrie Irving, who fractured his left thumb against the Trail Blazers on Thursday, has been cleared to play Wednesday against the Nets.": {
+  "he": "קיירי ארווינג, ששבר את האגודל השמאלי שלו במשחק נגד הטרייל בלייזרס ביום חמישי, קיבל אישור לשחק ביום רביעי נגד הנטס.",
+  "ts": 1797449679.5185852
+ },
  "LaMelo Ball scores 29 in return from ankle sprain as Timberwolves edge Jazz 119-115": {
   "he": "לאמלו בול קולע 29 נקודות לאחר חזרה מפציעה בקרסול, והטימברוולבס מנצחים את הג'אז 119-115",
   "ts": 1797346640.2783406
@@ -186,6 +182,10 @@
  "Magic forward Franz Wagner suffered a left ankle sprain in the third quarter against the Sixers and was ruled out.": {
   "he": "הפורוורד של המג'יק, פרנץ ואגנר, סבל מנקע בקרסול שמאל ברבע השלישי נגד הסיקסרס והושבת.",
   "ts": 1797210809.322378
+ },
+ "Mavs' Kyrie Irving (thumb fracture) cleared to play Wednesday vs. Nets": {
+  "he": "קיירי ארווינג מהמאבריקס (שבר באגודל) קיבל אישור לשחק ביום רביעי נגד הנטס",
+  "ts": 1797449678.297886
  },
  "Mavs' Kyrie Irving has thumb fracture but won't need surgery": {
   "he": "קיירי ארווינג מהמאבריקס סובל משבר באגודל, אך לא יזדקק לניתוח",
@@ -222,6 +222,14 @@
  "New York Knicks center Karl-Anthony Towns will miss Wednesday night's game against the Milwaukee Bucks because of right Achilles soreness.": {
   "he": "הסנטר של ניו יורק ניקס, קארל-אנתוני טאונס, יחמיץ את המשחק ביום רביעי בערב נגד מילווקי באקס בגלל כאבים בגיד אכילס הימני.",
   "ts": 1796266423.6318712
+ },
+ "Nick Nurse dismissed the idea that the 76ers are looking to trade Joel Embiid, adding that \"all kinds of stars\" are included in trade rumors every season.": {
+  "he": "ניק נרס דחה את הרעיון שפילדלפיה 76' מחפשת להעביר את ג'ואל אמביד בטרייד, והוסיף ש\"כל מיני כוכבים\" נכללים בשמועות על טריידים בכל עונה.",
+  "ts": 1797449677.4551044
+ },
+ "Nick Nurse says 76ers aren't looking to trade Joel Embiid amid Anthony Davis rumor": {
+  "he": "ניק נרס אומר שה-76ers לא מתכוונים להעביר את ג'ואל אמביד במסגרת השמועות על אנתוני דייוויס",
+  "ts": 1797449676.2890885
  },
  "Nikola Jokic is the Nuggets' only untouchable player in trade talks ahead of the Feb. 11 trade deadline as Denver searches for ways to improve its roster.": {
   "he": "ניקולה יוקיץ' הוא השחקן היחיד של הנאגטס שאינו ניתן להחלפה בשיחות טרייד לקראת מועד הסיום של הטריידים ב-11 בפברואר, בעוד דנוור מחפשת דרכים לשפר את הסגל שלה.",
@@ -371,10 +379,6 @@
   "he": "השעיות, מעצרים ואסרות: שערוריות הימורים בספורט מאז ביטול חוק PASPA",
   "ts": 1796892451.1410537
  },
- "The 2023 NBA champs are off to a slow start after not making any big changes in the offseason, and Nikola Jokic could opt out of his contract this summer.": {
-  "he": "אלופי ה-NBA לשנת 2023 פתחו את העונה באיטיות לאחר שלא ביצעו שינויים גדולים בפגרה, וניקולה יוקיץ' עשוי לבחור שלא להמשיך את החוזה שלו בקיץ הקרוב.",
-  "ts": 1796227244.4199028
- },
  "The Hawks ruled Jalen Johnson out due to a left ankle injury he suffered in the first quarter against the Trail Blazers.": {
   "he": "ההוקס פסלו את ג'יילן ג'ונסון עקב פציעה בקרסול שמאל שספג ברבע הראשון נגד הטרייל בלייזרס.",
   "ts": 1797191246.9847908
@@ -434,10 +438,6 @@
  "Ty Jerome, the Grizzlies' leading scorer this season at 21.9 points per game, will miss Tuesday's NBA Cup semifinal matchup against the Spurs with a hamstring strain.": {
   "he": "טיי ג'רום, הקלע המוביל של הגריזליס העונה עם 21.9 נקודות למשחק, יחמיץ את משחק חצי הגמר של גביע ה-NBA ביום שלישי נגד הספרס עקב מתיחה בשריר הירך האחורי.",
   "ts": 1796756165.7680082
- },
- "Tyrese Haliburton returns, plays 1st half of Pacers' win vs. Cavs": {
-  "he": "טייריס האליברטון חוזר, משחק במחצית הראשונה של הניצחון של הפייסרס על הקאבס",
-  "ts": 1796227245.1883779
  },
  "Utah Jazz rookie guard Darryn Peterson is expected to miss one to two weeks due to a strained groin, sources told ESPN.": {
   "he": "לפי מקורות שסיפרו ל-ESPN, הגארד הרוקי של יוטה ג'אז, דארין פיטרסון, צפוי להיעדר במשך שבוע עד שבועיים עקב מתיחה במפשעה.",
@@ -514,10 +514,6 @@
  "— Franz Wagner scored 18 points before leaving with a sprained left ankle, Jalen Suggs had 22 points and the Orlando Magic beat Philadelphia 118-100 on Saturday night, a season-high third straight loss for the 76ers.": {
   "he": "— פרנץ ואגנר קלע 18 נקודות לפני שעזב עם נקע בקרסול שמאל, ג'יילן סאגס קלע 22 נקודות ואורלנדו מג'יק ניצחה את פילדלפיה 118-100 בשבת בלילה, ההפסד השלישי ברציפות של ה-76ers העונה.",
   "ts": 1797150504.0953355
- },
- "— Giannis Antetokounmpo had 27 points and a tiebreaking score with 54 seconds left, Klay Thompson made seven 3-pointers to move to the brink of some NBA history, and the Miami Heat held off the Atlanta Hawks 105-100 on Tuesday night.": {
-  "he": "— יאניס אנטטוקונמפו קלע 27 נקודות וסל שקבע שוויון 54 שניות לפני סיום המשחק, קליי תומפסון קלע שבע שלשות בדרך להישג היסטורי ב-NBA, ומיאמי היט ניצחה את אטלנטה הוקס בתוצאה 105-100 ביום שלישי בלילה.",
-  "ts": 1796227248.0606694
  },
  "— LaMelo Ball had 29 points and seven assists in his return after missing seven games with a left ankle sprain, leading the Minnesota Timberwolves to a 119-115 victory over the Utah Jazz on Monday night.": {
   "he": "— לאמלו בול קלע 29 נקודות ומסר שבעה אסיסטים בחזרתו לאחר שהחמיץ שבעה משחקים בגלל נקע בקרסול שמאל, והוביל את מינסוטה טימברוולבס לניצחון 119-115 על יוטה ג'אז ביום שני בלילה.",
