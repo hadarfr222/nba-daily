@@ -47,14 +47,6 @@
   "he": "בריאן וינדהורסט וטים מקמהון בוחנים את שוקי העברות השחקנים סביב אד, זייון ועוד שישה כוכבים.",
   "ts": 1797025629.7339008
  },
- "Cavaliers guard James Harden is ill and was ruled out for Tuesday's game against the Pacers.": {
-  "he": "הגארד של הקאבלירס, ג'יימס הארדן, חולה ולא ישחק במשחק של יום שלישי נגד הפייסרס.",
-  "ts": 1796181551.2652721
- },
- "Cavaliers' James Harden out for Pacers game with illness": {
-  "he": "ג'יימס הארדן מהקאבלירס לא ישחק נגד הפייסרס בגלל מחלה",
-  "ts": 1796181550.4566817
- },
  "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action": {
   "he": "ההפסד של הקאבס ב-50 נקודות מעורר פגישת צוות; הארדן קורא לפחות דיבורים, יותר מעשים",
   "ts": 1796975061.627793
@@ -62,6 +54,10 @@
  "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win": {
   "he": "קארי, \"האוצר הלאומי\", חוזר אחרי היעדרות של 9 משחקים, קולע 47 בניצחון הווריורס",
   "ts": 1796712202.5049098
+ },
+ "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge": {
+  "he": "משרד המשפטים: דיימון ג'ונס מכר מידע על פציעות מטיי לואו ללא ידיעתו של מאמן הקליפרס",
+  "ts": 1797410745.9153936
  },
  "De'Aaron Fox exits Spurs' NBA Cup loss to Celtics with hamstring injury": {
   "he": "דיארון פוקס עוזב את המשחק של הספרס נגד הסלטיקס בגביע ה-NBA, בו הפסידו הספרס, עקב פציעה בשריר הירך האחורי",
@@ -86,6 +82,10 @@
  "Fanatics Studios -- the NBA's new event producer -- will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the dunk contest at All-Star Weekend in Phoenix in February, sources told ESPN on Friday.": {
   "he": "Fanatics Studios -- מפיק האירועים החדש של ה-NBA -- יעניק כרטיס אספנות ייחודי של Topps, ששוויו מוערך במיליון דולר, לזוכה בתחרות ההטבעות בסוף השבוע של משחק האולסטאר בפיניקס בפברואר, כך מסרו מקורות ל-ESPN ביום שישי.",
   "ts": 1797025625.289448
+ },
+ "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.": {
+  "he": "לפי מסמך בית משפט, עוזר המאמן לשעבר של ה-NBA, דיימון ג'ונס, קיבל מידע על פציעות מהמאמן הראשי של הקליפרס, טיי ליו, ומכר אותו, ללא ידיעתו של ליו, להימורים.",
+  "ts": 1797410746.9504097
  },
  "Giannis Antetokounmpo, Klay Thompson both score 27, lift Heat past Hawks 105-100": {
   "he": "יאניס אנטטוקונמפו וקליי תומפסון קולעים 27 נקודות כל אחד, ומעניקים ל-Heat ניצחון על ה-Hawks בתוצאה 105-100",
@@ -242,10 +242,6 @@
  "Pacers guard Quenton Jackson is expected to miss 10-12 weeks after suffering a Jones fracture in his left foot.": {
   "he": "הגארד של הפייסרס, קוונטון ג'קסון, צפוי להיעדר במשך 10-12 שבועות לאחר שסבל משבר ג'ונס בכף רגלו השמאלית.",
   "ts": 1796424042.8270855
- },
- "Pacers star Tyrese Haliburton scored 12 points in his first action since Oct. 26 because of a strained hamstring. He played 15 minutes of the first half and spent the entire second half on the bench cheering his teammates in a 124-107 win over the Cavs.": {
-  "he": "כוכב הפייסרס, טייריס האליברטון, קלע 12 נקודות במשחק הראשון שלו מאז ה-26 באוקטובר, לאחר שסבל ממתיחה בשריר הירך האחורי. הוא שיחק 15 דקות במחצית הראשונה ובילה את כל המחצית השנייה על הספסל, מעודד את חבריו לקבוצה בניצחון 124-107 על הקאבס.",
-  "ts": 1796181549.8202026
  },
  "Pacers' Quenton Jackson out 10-12 weeks with foot fracture": {
   "he": "קוונטון ג'קסון מהפייסרס ייעדר 10–12 שבועות עקב שבר בכף הרגל",
@@ -438,10 +434,6 @@
  "Ty Jerome, the Grizzlies' leading scorer this season at 21.9 points per game, will miss Tuesday's NBA Cup semifinal matchup against the Spurs with a hamstring strain.": {
   "he": "טיי ג'רום, הקלע המוביל של הגריזליס העונה עם 21.9 נקודות למשחק, יחמיץ את משחק חצי הגמר של גביע ה-NBA ביום שלישי נגד הספרס עקב מתיחה בשריר הירך האחורי.",
   "ts": 1796756165.7680082
- },
- "Tyrese Haliburton returns in Pacers' win, scores 12 points in 15 minutes": {
-  "he": "טייריס האליברטון חוזר בניצחון של הפייסרס, קולע 12 נקודות ב-15 דקות",
-  "ts": 1796181548.8337004
  },
  "Tyrese Haliburton returns, plays 1st half of Pacers' win vs. Cavs": {
   "he": "טייריס האליברטון חוזר, משחק במחצית הראשונה של הניצחון של הפייסרס על הקאבס",
