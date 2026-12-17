@@ -75,17 +75,9 @@
   "he": "דריימונד גרין יחמיץ משחק שני ברציפות כאשר הווריורס יפתחו מסע משחקי חוץ בן חמישה משחקים נגד הקאבלירס. גולדן סטייט אומרת שלפורוורד יש פגיעה בכתף ימין.",
   "ts": 1797107440.4284844
  },
- "ESPN Analytics is unveiling the NBA Trade Lab, an interactive web application for fans to build, save and vote on mock trades.": {
-  "he": "ESPN Analytics חושפת את NBA Trade Lab, אפליקציית אינטרנט אינטראקטיבית המאפשרת לאוהדים לבנות, לשמור ולהצביע על עסקאות דמה.",
-  "ts": 1796329847.9224997
- },
  "Eric Moody outlines the fantasy impact on both the Nuggets and Clippers following their trade.": {
   "he": "אריק מודי מתאר את ההשפעה התיאורטית על הנאגטס ועל הקליפרס בעקבות הטרייד ביניהם.",
   "ts": 1797530379.4970324
- },
- "Eric Moody thinks Dejounte Murray will benefit from having been traded, but the jury is out on Jalen Green.": {
-  "he": "אריק מודי חושב שדז'ונטה מארי ירוויח מהטרייד, אבל לגבי ג'יילן גרין עדיין לא ברור.",
-  "ts": 1796329844.4653072
  },
  "Eric Moody thinks Trey Murphy III has the most to gain after the Brooklyn Nets-New Orleans Pelicans trade.": {
   "he": "אריק מודי חושב שלטריי מרפי השלישי יש הכי הרבה מה להרוויח אחרי העסקה בין ברוקלין נטס לניו אורלינס פליקנס.",
@@ -94,6 +86,10 @@
  "Fanatics Studios -- the NBA's new event producer -- will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the dunk contest at All-Star Weekend in Phoenix in February, sources told ESPN on Friday.": {
   "he": "Fanatics Studios -- מפיק האירועים החדש של ה-NBA -- יעניק כרטיס אספנות ייחודי של Topps, ששוויו מוערך במיליון דולר, לזוכה בתחרות ההטבעות בסוף השבוע של משחק האולסטאר בפיניקס בפברואר, כך מסרו מקורות ל-ESPN ביום שישי.",
   "ts": 1797025625.289448
+ },
+ "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic": {
+  "he": "עדכון דירוגי הליגה של נקודות הפנטזי הופס: וומבי תופס את המקום הראשון על חשבון יוקיץ'",
+  "ts": 1797546143.750568
  },
  "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.": {
   "he": "לפי מסמך בית משפט, עוזר המאמן לשעבר של ה-NBA, דיימון ג'ונס, קיבל מידע על פציעות מהמאמן הראשי של הקליפרס, טיי ליו, ומכר אותו, ללא ידיעתו של ליו, להימורים.",
@@ -146,10 +142,6 @@
  "Kings GM Scott Perry cites underperformance for Doug Christie firing": {
   "he": "ה-GM של הקינגס, סקוט פרי, מציין ביצועים לקויים כסיבה לפיטוריו של דאג כריסטי",
   "ts": 1796359289.744415
- },
- "Kings fire Doug Christie after NBA-worst 2-19 start to season": {
-  "he": "הקינגס מפטרים את דאג כריסטי אחרי הפתיחה הגרועה ביותר ב-NBA לעונה עם מאזן של 2-19",
-  "ts": 1796329841.69736
  },
  "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time": {
   "he": "קליי תומפסון עוקף את ריי אלן: המסע של הקלע המדויק למקום השלישי בכל הזמנים",
@@ -291,6 +283,14 @@
   "he": "שחקנים, מאמנים ואנשי פנים בליגה מציגים את דעתם על גל הפציעות בתחילת העונה שמשפיע על ה-NBA כבר שנים.",
   "ts": 1796841886.1507595
  },
+ "Raptors star Kawhi Leonard underwent an arthroscopic procedure to address his swelling left knee and will miss at least two months, the team announced Thursday.": {
+  "he": "כוכב הראפטורס, קוואי לאונרד, עבר ניתוח ארתרוסקופי כדי לטפל בנפיחות בברכו השמאלית, ויהיה נעדר לפחות חודשיים, הודיעה הקבוצה ביום חמישי.",
+  "ts": 1797546142.9784257
+ },
+ "Raptors' Leonard out two months after undergoing knee procedure": {
+  "he": "ליאונרד מהראפטורס ייעדר חודשיים לאחר שעבר ניתוח בברך",
+  "ts": 1797546142.0602708
+ },
  "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.": {
   "he": "ראסל ווסטברוק מחזיק בשיא ה-NBA למספר הטריפל-דאבלים הרב ביותר בקריירה. גלו מי עוד מצטרף אליו לרשימה.",
   "ts": 1796651920.9145737
@@ -342,10 +342,6 @@
  "Sources: Spurs' Keldon Johnson to be out a few weeks with hamstring strain": {
   "he": "מקורות: קלדון ג'ונסון מספרס יושבת כמה שבועות בגלל מתיחה בשריר הירך האחורי",
   "ts": 1796935255.046454
- },
- "Sources: Suns trading Jalen Green to Pelicans for Dejounte Murray": {
-  "he": "מקורות: הסאנס מעבירים את ג'יילן גרין לפליקנס תמורת דז'ונטה מארי",
-  "ts": 1796329845.0810554
  },
  "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs": {
   "he": "מקורות: הפורוורד הוותיק טוביאס האריס עומד לערוך את הופעת הבכורה שלו העונה עבור הספארס המדולדלים",
@@ -415,10 +411,6 @@
   "he": "ההיט פסלו את יאניס אנטטוקומפו ממשחק ההפסד ביום שני 138-110 לפייסרס בגלל כאבים באצבע ברגל שמאל, ואז איבדו את קליי תומפסון במהלך המשחק בגלל נקע בקרסול שמאל.",
   "ts": 1796704305.5903184
  },
- "The Kings, who have the NBA's worst record at 2-19, have fired head coach Doug Christie, with Mike Woodson assuming the role of interim head coach.": {
-  "he": "הקינגס, בעלי המאזן הגרוע ביותר ב-NBA עם 2 ניצחונות ו-19 הפסדים, פיטרו את המאמן הראשי דאג כריסטי, ומייק וודסון ייכנס לתפקיד המאמן הראשי הזמני.",
-  "ts": 1796329842.802216
- },
  "The NBA impact if Chris Paul had joined the Lakers, 15 years later": {
   "he": "ההשפעה על ה-NBA אם כריס פול היה מצטרף ללייקרס, 15 שנה מאוחר יותר",
   "ts": 1796747051.0484514
@@ -434,10 +426,6 @@
  "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.": {
   "he": "הנגטס מעבירים את אהרון גורדון, זיק ננאג'י, בחירת סיבוב ראשון ב-2031 ובחירת סיבוב שני לקליפרס תמורת רוי האצ'ימורה, דרק ג'ונס ג'וניור וקריס דאן.",
   "ts": 1797502658.0018601
- },
- "The Suns are trading Jalen Green to the Pelicans for Dejounte Murray, a second-round pick and a second-round swap, sources told ESPN.": {
-  "he": "הסאנס מעבירים את ג'יילן גרין לפליקנס תמורת דז'ונטה מארי, בחירה בסיבוב השני והחלפה בסיבוב השני, כך מסרו מקורות ל-ESPN.",
-  "ts": 1796329846.008841
  },
  "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.": {
   "he": "הקלע ללא כדור המסוכן ביותר בהיסטוריה של ה-NBA עקף זה עתה את ריי אלן והגיע למקום השלישי ברשימת הקלעים לשלוש נקודות בכל הזמנים.",
@@ -459,13 +447,13 @@
   "he": "מעקב אחר השערוריות האחרונות והבולטות מאז שבית המשפט העליון ביטל את האיסור על הימורים בספורט.",
   "ts": 1796892452.0165312
  },
- "Try the NBA trade builder: ESPN Analytics' new tool for mock deals": {
-  "he": "נסו את בונה העסקאות של ה-NBA: הכלי החדש של ESPN Analytics לעסקאות מדומות",
-  "ts": 1796329846.7638743
- },
  "Ty Jerome, the Grizzlies' leading scorer this season at 21.9 points per game, will miss Tuesday's NBA Cup semifinal matchup against the Spurs with a hamstring strain.": {
   "he": "טיי ג'רום, הקלע המוביל של הגריזליס העונה עם 21.9 נקודות למשחק, יחמיץ את משחק חצי הגמר של גביע ה-NBA ביום שלישי נגד הספרס עקב מתיחה בשריר הירך האחורי.",
   "ts": 1796756165.7680082
+ },
+ "Updated fantasy basketball rankings for points leagues: Wemby is No. 1, Clippers/Nuggets trade shakes things up.": {
+  "he": "דירוגי פנטזי באסקטבול מעודכנים עבור ליגות נקודות: ומבי הוא מספר 1, העסקה בין הקליפרס לנאגטס מערערת את הסדר.",
+  "ts": 1797546144.5172396
  },
  "Utah Jazz rookie guard Darryn Peterson is expected to miss one to two weeks due to a strained groin, sources told ESPN.": {
   "he": "לפי מקורות שסיפרו ל-ESPN, הגארד הרוקי של יוטה ג'אז, דארין פיטרסון, צפוי להיעדר במשך שבוע עד שבועיים עקב מתיחה במפשעה.",
@@ -518,10 +506,6 @@
  "Which players benefit the most from the trade between the Pelicans and Nets?": {
   "he": "אילו שחקנים מרוויחים הכי הרבה מהטרייד בין הפליקנס לנטס?",
   "ts": 1797025627.2199445
- },
- "Why Dejounte Murray benefits more than Jalen Green in the Pelicans-Suns trade": {
-  "he": "מדוע דג'ונטה מארי מרוויח יותר מג'יילן גרין בעסקת הטרייד בין הפליקנס לסאנס",
-  "ts": 1796329843.6912563
  },
  "Why Keaton Wagler could be the biggest fantasy winner of the Aaron Gordon trade": {
   "he": "מדוע קיטון וגלר עשוי להיות המנצח הגדול ביותר של טרייד אהרון גורדון",
