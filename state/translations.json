@@ -1,4 +1,8 @@
 {
+ "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals": {
+  "he": "דירוגי טריידים ב-NBA לעונת 2026-27: אהרון גורדון, מייקל פורטר ג'וניור ועסקאות נוספות",
+  "ts": 1797502660.5777524
+ },
  "2026-27 NBA trade grades: Michael Porter Jr., Jalen Green and more deals": {
   "he": "דירוגי טריידים ב-NBA לעונת 2026-27: מייקל פורטר ג'וניור, ג'יילן גרין ועסקאות נוספות",
   "ts": 1796975056.6751554
@@ -139,21 +143,9 @@
   "he": "הקינגס מפטרים את דאג כריסטי אחרי הפתיחה הגרועה ביותר ב-NBA לעונה עם מאזן של 2-19",
   "ts": 1796329841.69736
  },
- "Kings guard Zach LaVine will miss at least two more weeks due to pain around the patellar tendon in his right knee,": {
-  "he": "השומר של הקינגס, זאק לוין, יחמיץ לפחות עוד שבועיים בגלל כאבים סביב גיד הפיקה בברך ימין שלו,",
-  "ts": 1796266425.2517686
- },
- "Kings' Zach LaVine out at least 2 more weeks due to knee pain": {
-  "he": "זאק לוין מהקינגס ייעדר לפחות עוד שבועיים בגלל כאבי ברכיים",
-  "ts": 1796266424.3239934
- },
  "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time": {
   "he": "קליי תומפסון עוקף את ריי אלן: המסע של הקלע המדויק למקום השלישי בכל הזמנים",
   "ts": 1796359287.9000976
- },
- "Knicks' Karl-Anthony Towns out vs. Bucks with Achilles soreness": {
-  "he": "קארל-אנתוני טאונס מהניקס לא ישחק נגד הבאקס בגלל כאבים בגיד אכילס",
-  "ts": 1796266422.5801363
  },
  "Kyrie Irving is considered day-to-day with a fracture in his left thumb, Mavericks coach Dusty May announced.": {
   "he": "קיירי ארווינג נמצא במעקב יומיומי עקב שבר באגודל שמאל, הודיע מאמן המאבריקס, דאסטי מיי.",
@@ -171,9 +163,21 @@
   "he": "לאמלו בול קולע 29 נקודות לאחר חזרה מפציעה בקרסול, והטימברוולבס מנצחים את הג'אז 119-115",
   "ts": 1797346640.2783406
  },
+ "Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense": {
+  "he": "הלייקרס עומדים בפני הטימברוולבס בתוצאה 121-118 עם 42 נקודות של לוקה דונצ'יץ' והגנה קשוחה בסוף המשחק",
+  "ts": 1797502658.9780557
+ },
  "Lakers star Luka Doncic (calf) to miss game vs. Pelicans": {
   "he": "כוכב הלייקרס לוקה דונצ'יץ' (שריר התאומים) יחמיץ את המשחק נגד הפליקנס",
   "ts": 1797238661.3284988
+ },
+ "Luka Doncic had a historic return to the Lakers lineup Wednesday, personally outscoring the Timberwolves 31-30 in the first quarter.": {
+  "he": "לוקה דונצ'יץ' חזר באופן היסטורי לסגל של הלייקרס ביום רביעי, והשיג לבדו יותר נקודות מהטימברוולבס – 31 לעומת 30 – ברבע הראשון.",
+  "ts": 1797502656.113925
+ },
+ "Luka Doncic returns to Lakers with 31-point first quarter vs. Timberwolves": {
+  "he": "לוקה דונצ'יץ' חוזר ללייקרס עם 31 נקודות ברבע הראשון מול הטימברוולבס",
+  "ts": 1797502654.9917874
  },
  "Luka Doncic will miss a second straight game because of a right calf contusion when the Lakers host the Pelicans on Monday night.": {
   "he": "לוקה דונצ'יץ' יחמיץ משחק שני ברציפות בגלל חבלה בשריר התאומים הימני, כאשר הלייקרס יארחו את הפליקנס ביום שני בערב.",
@@ -223,10 +227,6 @@
   "he": "לפי מקורות, הנטס רוכשים את טריי מרפי וג'ורדן פול מהפליקנס תמורת מייקל פורטר, טרנס מאן ושני בחירות סיבוב ראשון בדראפט",
   "ts": 1796975054.6715343
  },
- "New York Knicks center Karl-Anthony Towns will miss Wednesday night's game against the Milwaukee Bucks because of right Achilles soreness.": {
-  "he": "הסנטר של ניו יורק ניקס, קארל-אנתוני טאונס, יחמיץ את המשחק ביום רביעי בערב נגד מילווקי באקס בגלל כאבים בגיד אכילס הימני.",
-  "ts": 1796266423.6318712
- },
  "Nick Nurse dismissed the idea that the 76ers are looking to trade Joel Embiid, adding that \"all kinds of stars\" are included in trade rumors every season.": {
   "he": "ניק נרס דחה את הרעיון שפילדלפיה 76' מחפשת להעביר את ג'ואל אמביד בטרייד, והוסיף ש\"כל מיני כוכבים\" נכללים בשמועות על טריידים בכל עונה.",
   "ts": 1797449677.4551044
@@ -246,6 +246,10 @@
  "Notable pro sports trades between opponents on game day": {
   "he": "העברות בולטות של ספורטאים מקצועיים בין יריבים ביום המשחק",
   "ts": 1797025625.9389856
+ },
+ "Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn": {
+  "he": "הנאגטס מעבירים את גורדון לקליפרס תמורת האצ'ימורה, ג'ונס ודאן",
+  "ts": 1797502656.9574738
  },
  "On the 15th anniversary of the Paul trade that never happened, let's examine the trajectories of 12 stars who could've had very different careers.": {
   "he": "במלאת 15 שנה לעסקת פול שלא התרחשה, בואו נבחן את המסלולים של 12 כוכבים שהקריירות שלהם יכלו להיות שונות מאוד.",
@@ -270,10 +274,6 @@
  "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics": {
   "he": "קייד קנינגהאם מהפיסטונס לא ישחק במשחק גביע ה-NBA נגד הסלטיקס",
   "ts": 1796437401.2409735
- },
- "Pistons' Jalen Duren sprains ankle while rehabbing hamstring, out another week": {
-  "he": "ג'יילן דיורן מהפיסטונס נקע את הקרסול בזמן שיקום מפציעה בשריר הירך האחורי, וייעדר עוד שבוע",
-  "ts": 1796266426.2183015
  },
  "Players, coaches and league insiders offer their thoughts on the early-season injury onslaught that has impacted the NBA for years.": {
   "he": "שחקנים, מאמנים ואנשי פנים בליגה מציגים את דעתם על גל הפציעות בתחילת העונה שמשפיע על ה-NBA כבר שנים.",
@@ -411,9 +411,9 @@
   "he": "הנטס מעבירים את מייקל פורטר ג'וניור, את טרנס מאן, שתי בחירות בסיבוב הראשון ושתי בחירות בסיבוב השני לפליקנס תמורת טריי מרפי השלישי וג'ורדן פול, כך מסרו מקורות.",
   "ts": 1796975055.7797616
  },
- "The Pistons' Jalen Duren, who was rehabbing his hamstring, sprained his ankle during a workout Monday and is out at least another week.": {
-  "he": "ג'יילן דיורן מהפיסטונס, שהיה בתהליך שיקום מפציעה בשריר הירך האחורי, נקע את הקרסול במהלך אימון ביום שני ויהיה מחוץ למשחק לפחות עוד שבוע.",
-  "ts": 1796266427.261073
+ "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.": {
+  "he": "הנגטס מעבירים את אהרון גורדון, זיק ננאג'י, בחירת סיבוב ראשון ב-2031 ובחירת סיבוב שני לקליפרס תמורת רוי האצ'ימורה, דרק ג'ונס ג'וניור וקריס דאן.",
+  "ts": 1797502658.0018601
  },
  "The Suns are trading Jalen Green to the Pelicans for Dejounte Murray, a second-round pick and a second-round swap, sources told ESPN.": {
   "he": "הסאנס מעבירים את ג'יילן גרין לפליקנס תמורת דז'ונטה מארי, בחירה בסיבוב השני והחלפה בסיבוב השני, כך מסרו מקורות ל-ESPN.",
@@ -471,6 +471,10 @@
   "he": "יש לנו את החדשות העדכניות ביותר על טריידים ב-NBA, שמועות וניתוחים ממקורבים של ESPN, עם עדכונים יומיים עד למועד האחרון ב-11 בפברואר.",
   "ts": 1797346637.2093253
  },
+ "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones Jr. and Dunn.": {
+  "he": "אנחנו מדרגים את עסקאות הטרייד הגדולות ביותר של ה-NBA בעונה זו, כולל העסקה ששלחה את גורדון, נאג'י ובחירות דראפט לקליפרס תמורת האצ'ימורה, ג'ונס ג'וניור ודאן.",
+  "ts": 1797502661.4897828
+ },
  "We're grading the biggest NBA trades of the season, including the deal that sent Jalen Green to New Orleans and Dejounte Murray to Phoenix.": {
   "he": "אנחנו מדרגים את העברות השחקנים הגדולות ביותר ב-NBA של העונה, כולל העסקה ששלחה את ג'יילן גרין לניו אורלינס ואת דז'ונטה מארי לפיניקס.",
   "ts": 1796975057.5004838
@@ -526,6 +530,10 @@
  "— LaMelo Ball had 29 points and seven assists in his return after missing seven games with a left ankle sprain, leading the Minnesota Timberwolves to a 119-115 victory over the Utah Jazz on Monday night.": {
   "he": "— לאמלו בול קלע 29 נקודות ומסר שבעה אסיסטים בחזרתו לאחר שהחמיץ שבעה משחקים בגלל נקע בקרסול שמאל, והוביל את מינסוטה טימברוולבס לניצחון 119-115 על יוטה ג'אז ביום שני בלילה.",
   "ts": 1797346641.625134
+ },
+ "— Luka Doncic returned from injury with a 31-point first quarter, the most in team history, and led the": {
+  "he": "— לוקה דונצ'יץ' חזר מפציעה עם 31 נקודות ברבע הראשון, הכי הרבה בהיסטוריה של הקבוצה, והוביל את",
+  "ts": 1797502659.7477112
  },
  "— Rookie Yaxel Lendeborg scored 27, Stephen Curry added 24 in his third game back from injury and the Golden State Warriors began a five-game road trip with a 116-106 win over the slumping Cleveland Cavaliers on Saturday night.": {
   "he": "— השחקן המתחיל יאקסל לנדבורג קלע 27 נקודות, סטפן קרי הוסיף 24 נקודות במשחק השלישי שלו מאז חזר מפציעה, וגולדן סטייט ווריורס פתחו סדרת משחקי חוץ בת חמישה משחקים עם ניצחון 116-106 על קליבלנד קאבלירס, שנמצאת בתקופה חלשה, בשבת בלילה.",
