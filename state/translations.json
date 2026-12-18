@@ -139,14 +139,6 @@
   "he": "ג'ייסון טייטום, שעדיין נמצא בתחילת תהליך ההחלמה שלו מקרע בגיד אכילס, אמר שהביצועים היעילים שלו עם 27 נקודות בניצחון של בוסטון על דטרויט בגביע ה-NBA \"היו צעד גדול\".",
   "ts": 1796566507.3112886
  },
- "Kings GM Scott Perry cites underperformance for Doug Christie firing": {
-  "he": "ה-GM של הקינגס, סקוט פרי, מציין ביצועים לקויים כסיבה לפיטוריו של דאג כריסטי",
-  "ts": 1796359289.744415
- },
- "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time": {
-  "he": "קליי תומפסון עוקף את ריי אלן: המסע של הקלע המדויק למקום השלישי בכל הזמנים",
-  "ts": 1796359287.9000976
- },
  "Kyrie Irving is considered day-to-day with a fracture in his left thumb, Mavericks coach Dusty May announced.": {
   "he": "קיירי ארווינג נמצא במעקב יומיומי עקב שבר באגודל שמאל, הודיע מאמן המאבריקס, דאסטי מיי.",
   "ts": 1797107441.3733504
@@ -247,6 +239,10 @@
   "he": "העברות בולטות של ספורטאים מקצועיים בין יריבים ביום המשחק",
   "ts": 1797025625.9389856
  },
+ "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.": {
+  "he": "המאמן של הנאגטס, דיוויד אדלמן, עדיין היה קצת מזועזע יום אחרי שארון גורדון, שעזר לדנבר לזכות בתואר ה-NBA הראשון והיחיד שלה, הועבר בטרייד לקליפרס ביום רביעי בלילה.",
+  "ts": 1797572658.4863458
+ },
  "Nuggets trading Aaron Gordon to Clippers for Hachimura, Jones, Dunn": {
   "he": "הנאגטס מעבירים את ארון גורדון לקליפרס תמורת האצ'ימורה, ג'ונס ודאן",
   "ts": 1797507011.3766572
@@ -254,6 +250,10 @@
  "Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn": {
   "he": "הנאגטס מעבירים את גורדון לקליפרס תמורת האצ'ימורה, ג'ונס ודאן",
   "ts": 1797502656.9574738
+ },
+ "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon": {
+  "he": "דייוויד אדלמן מהנאגטס מרגיש את העוקץ של טרייד שבו נשלח 'חברו' אהרון גורדון",
+  "ts": 1797572657.3715136
  },
  "On the 15th anniversary of the Paul trade that never happened, let's examine the trajectories of 12 stars who could've had very different careers.": {
   "he": "במלאת 15 שנה לעסקת פול שלא התרחשה, בואו נבחן את המסלולים של 12 כוכבים שהקריירות שלהם יכלו להיות שונות מאוד.",
@@ -294,10 +294,6 @@
  "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.": {
   "he": "ראסל ווסטברוק מחזיק בשיא ה-NBA למספר הטריפל-דאבלים הרב ביותר בקריירה. גלו מי עוד מצטרף אליו לרשימה.",
   "ts": 1796651920.9145737
- },
- "Sacramento general manager Scott Perry fired coach Doug Christie amid the Kings' NBA-worst start to the season.": {
-  "he": "מנהל סקרמנטו הכללי, סקוט פרי, פיטר את המאמן דאג כריסטי בעקבות הפתיחה הגרועה ביותר של קינגס לעונת ה-NBA.",
-  "ts": 1796359290.6891904
  },
  "Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets": {
   "he": "סקוטה ברנס משווה את שיא הראפטורס עם 54 נקודות, שיא הקריירה שלו, בניצחון 117-111 על ההורנטס",
@@ -426,10 +422,6 @@
  "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.": {
   "he": "הנגטס מעבירים את אהרון גורדון, זיק ננאג'י, בחירת סיבוב ראשון ב-2031 ובחירת סיבוב שני לקליפרס תמורת רוי האצ'ימורה, דרק ג'ונס ג'וניור וקריס דאן.",
   "ts": 1797502658.0018601
- },
- "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.": {
-  "he": "הקלע ללא כדור המסוכן ביותר בהיסטוריה של ה-NBA עקף זה עתה את ריי אלן והגיע למקום השלישי ברשימת הקלעים לשלוש נקודות בכל הזמנים.",
-  "ts": 1796359288.832622
  },
  "The struggling Cavaliers held a lengthy postgame meeting after a 139-89 loss to the Heat that tied for the third-worst defeat in franchise history.": {
   "he": "הקאבלירס, שנמצאים במשבר, קיימו פגישה ארוכה לאחר המשחק בעקבות ההפסד 139-89 למיאמי היט, שהיה ההפסד השלישי הגדול ביותר בהיסטוריה של הקבוצה.",
