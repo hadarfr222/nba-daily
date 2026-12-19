@@ -23,6 +23,10 @@
   "he": "בעסקה בין ברוקלין נטס לפליקנס הוחלפו שחקנים ששיחקו זה נגד זה מוקדם יותר באותו ערב.",
   "ts": 1797025626.6130846
  },
+ "Already thin entering Friday's game against Charlotte, the Thunder lost guard Ajay Mitchell to an apparent left leg injury late in the second quarter.": {
+  "he": "הת'אנדר, שכבר היו בסגל מצומצם כשנכנסו למשחק ביום שישי נגד שארלוט, איבדו את הגארד אג'יי מיטשל עקב פציעה ברורה ברגל שמאל לקראת סוף הרבע השני.",
+  "ts": 1797672703.366412
+ },
  "As the NBA trade season nears, the future of Anthony Davis is in focus again. Here's everything Shams is hearing.": {
   "he": "ככל שעונת העברות השחקנים ב-NBA מתקרבת, העתיד של אנתוני דייוויס שוב עומד במרכז תשומת הלב. הנה כל מה ששמס שומע.",
   "ts": 1796747053.888639
@@ -123,9 +127,13 @@
   "he": "ההיט מאבדים את יאניס אנטטוקונמפו, ומאבדים את קליי תומפסון בגלל נקע בקרסול",
   "ts": 1796704304.6696203
  },
- "In speaking with reporters Friday, Kings guard Malik Monk credited a tight ankle for his not entering Monday's game against the Pelicans when Doug Christie asked him to, a scene that occurred the same week the coach was fired.": {
-  "he": "בשיחה עם עיתונאים ביום שישי, הגארד של הקינגס, מאליק מונק, ייחס את אי-הכניסתו למשחק ביום שני נגד הפליקנס, כאשר דאג כריסטי ביקש ממנו להיכנס, לפציעה בקרסול, אירוע שאירע באותו השבוע שבו פוטר המאמן.",
-  "ts": 1796437400.5005248
+ "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury": {
+  "he": "אג'יי מיטשל מהת'אנדר, שסובל מפציעות רבות, פונה עם פציעה ברגל שנראית חמורה",
+  "ts": 1797672702.0772738
+ },
+ "Jalen Suggs scores a career-high 45 as the Magic beat the Nets 101-97": {
+  "he": "ג'יילן סאגס קולע 45 נקודות, שיא בקריירה שלו, והמג'יק מנצחים את הנטס 101-97",
+  "ts": 1797672704.1447425
  },
  "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win": {
   "he": "ג'ייסון טייטום עושה 'צעד גדול' עם ערב יעיל בניצחון של הסלטיקס בגביע ה-NBA",
@@ -274,14 +282,6 @@
  "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.": {
   "he": "כוכב הפייסרס, טייריס האליברטון, יחמיץ תקופה ממושכת עקב החמרה במתיחה בשריר הירך האחורי השמאלי שלו, כך אמרו מקורות לשמס צ'רניה מ-ESPN.",
   "ts": 1797636633.179929
- },
- "Pistons guard Cade Cunningham will miss Saturday night's NBA Cup game against the Celtics because of right knee tendinopathy.": {
-  "he": "הגארד של הפיסטונס, קייד קנינגהאם, יחמיץ את משחק גביע ה-NBA בשבת בערב נגד הסלטיקס בגלל טנדינופתיה בברך ימין.",
-  "ts": 1796437402.130838
- },
- "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics": {
-  "he": "קייד קנינגהאם מהפיסטונס לא ישחק במשחק גביע ה-NBA נגד הסלטיקס",
-  "ts": 1796437401.2409735
  },
  "Players, coaches and league insiders offer their thoughts on the early-season injury onslaught that has impacted the NBA for years.": {
   "he": "שחקנים, מאמנים ואנשי פנים בליגה מציגים את דעתם על גל הפציעות בתחילת העונה שמשפיע על ה-NBA כבר שנים.",
@@ -435,10 +435,6 @@
   "he": "הקאבלירס, שנמצאים במשבר, קיימו פגישה ארוכה לאחר המשחק בעקבות ההפסד 139-89 למיאמי היט, שהיה ההפסד השלישי הגדול ביותר בהיסטוריה של הקבוצה.",
   "ts": 1796975062.5294714
  },
- "Tight ankle kept Kings G Monk from entering Christie's penultimate game as coach": {
-  "he": "קרסול נפוח מנע מהמאמן קינגס ג'י מונק להיכנס למשחק הלפני אחרון של כריסטי",
-  "ts": 1796437399.1282513
- },
  "Tobias Harris is expected to make his Spurs debut Sunday against the Clippers after missing the start of the season because of a strained left calf, sources told ESPN.": {
   "he": "לפי מקורות שסיפרו ל-ESPN, טוביאס האריס צפוי לערוך את הופעת הבכורה שלו בספרס ביום ראשון נגד הקליפרס, לאחר שהחמיץ את פתיחת העונה בגלל מתיחה בשריר התאומים השמאלי.",
   "ts": 1797150496.9674501
@@ -542,6 +538,10 @@
  "— Franz Wagner scored 18 points before leaving with a sprained left ankle, Jalen Suggs had 22 points and the Orlando Magic beat Philadelphia 118-100 on Saturday night, a season-high third straight loss for the 76ers.": {
   "he": "— פרנץ ואגנר קלע 18 נקודות לפני שעזב עם נקע בקרסול שמאל, ג'יילן סאגס קלע 22 נקודות ואורלנדו מג'יק ניצחה את פילדלפיה 118-100 בשבת בלילה, ההפסד השלישי ברציפות של ה-76ers העונה.",
   "ts": 1797150504.0953355
+ },
+ "— Jalen Suggs scored a career-high 45 points including the go-ahead basket with 50 seconds to play and four free throws in the final 30 seconds, and the Orlando Magic held on for a 101-97 win over the Brooklyn Nets on Friday night.": {
+  "he": "— ג'יילן סאגס קלע 45 נקודות, שיא בקריירה שלו, כולל הסל שהעניק לקבוצתו יתרון 50 שניות לפני סיום המשחק וארבע זריקות עונשין ב-30 השניות האחרונות, ואורלנדו מג'יק החזיקה מעמד וניצחה את ברוקלין נטס בתוצאה 101-97 ביום שישי בלילה.",
+  "ts": 1797672705.8115385
  },
  "— LaMelo Ball had 29 points and seven assists in his return after missing seven games with a left ankle sprain, leading the Minnesota Timberwolves to a 119-115 victory over the Utah Jazz on Monday night.": {
   "he": "— לאמלו בול קלע 29 נקודות ומסר שבעה אסיסטים בחזרתו לאחר שהחמיץ שבעה משחקים בגלל נקע בקרסול שמאל, והוביל את מינסוטה טימברוולבס לניצחון 119-115 על יוטה ג'אז ביום שני בלילה.",
