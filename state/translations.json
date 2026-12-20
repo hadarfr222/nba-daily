@@ -11,6 +11,10 @@
   "he": "דירוגי טריידים ב-NBA לעונת 2026-27: מייקל פורטר ג'וניור, ג'יילן גרין ועסקאות נוספות",
   "ts": 1796975056.6751554
  },
+ "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.": {
+  "he": "הסנטר של ה-76ers, ג'ואל אמביד, לא ישחק במשחק ביום שני נגד שרלוט הורנטס עקב נקע בקרסול שמאל/חבלה בעצם, ומצבו ייבדק מחדש בעוד שבוע.",
+  "ts": 1797808738.2041116
+ },
  "76ers forward Jaylen Brown is targeting Thursday's game against the Mavericks for his return from a left hamstring injury that has kept him out since Nov. 25.": {
   "he": "ג'יילן בראון, הפורוורד של ה-76ers, מכוון לחזור למשחק ביום חמישי נגד המאבריקס לאחר פציעה בשריר הירך האחורי השמאלי שהשביתה אותו מאז ה-25 בנובמבר.",
   "ts": 1797286017.064019
@@ -107,9 +111,17 @@
   "he": "לקלע הגריזליס, טיי ג'רום, אובחן מתיחה בינונית בשריר הירך האחורי הימני, והוא יעבור הערכה מחודשת בעוד שלושה שבועות, הודיעה הקבוצה ביום חמישי.",
   "ts": 1796935254.1713078
  },
+ "Grizzlies rookie Cameron Boozer appears to be on the verge of returning from a right ankle sprain that has kept him out since Nov. 21.": {
+  "he": "נראה שהרוקי של הגריזליס, קמרון ביוזר, עומד לחזור אחרי נקע בקרסול ימין שהשבית אותו מאז 21 בנובמבר.",
+  "ts": 1797808739.7020895
+ },
  "Grizzlies without Ty Jerome, Jerami Grant in NBA Cup semifinal vs. Spurs": {
   "he": "הגריזליס ללא טיי ג'רום, ג'רמי גרנט בחצי גמר גביע ה-NBA נגד הספרס",
   "ts": 1796791178.4363174
+ },
+ "Grizzlies' Cameron Boozer on verge of return from ankle injury": {
+  "he": "קמרון בוזר מהגריזליס עומד לחזור מפציעה בקרסול",
+  "ts": 1797808738.8901517
  },
  "Grizzlies' Ty Jerome (hamstring) to be reevaluated in 3 weeks": {
   "he": "טיי ג'רום מהגריזליס (שריר הירך האחורי) ייבדק מחדש בעוד 3 שבועות",
@@ -187,6 +199,10 @@
   "he": "לוקה דונצ'יץ' יחמיץ משחק שני ברציפות בגלל חבלה בשריר התאומים הימני, כאשר הלייקרס יארחו את הפליקנס ביום שני בערב.",
   "ts": 1797238662.469502
  },
+ "Magic center Goga Bitadze will miss the remainder of the season due to a ruptured left pectoral tendon, the team announced Sunday.": {
+  "he": "הסנטר של המג'יק, גוגה ביטאדזה, יחמיץ את שארית העונה עקב קרע בגיד החזה השמאלי, הודיעה הקבוצה ביום ראשון.",
+  "ts": 1797808741.2983816
+ },
  "Magic forward Franz Wagner exits vs. 76ers with ankle injury": {
   "he": "הפורוורד של המג'יק, פרנץ ואגנר, יוצא מהמשחק נגד ה-76ers עם פציעה בקרסול",
   "ts": 1797210808.5968435
@@ -194,6 +210,10 @@
  "Magic forward Franz Wagner suffered a left ankle sprain in the third quarter against the Sixers and was ruled out.": {
   "he": "הפורוורד של המג'יק, פרנץ ואגנר, סבל מנקע בקרסול שמאל ברבע השלישי נגד הסיקסרס והושבת.",
   "ts": 1797210809.322378
+ },
+ "Magic's Goga Bitadze out for season with ruptured pectoral tendon": {
+  "he": "גוגה ביטאדזה מהמג'יק יושבת בעונה עם קרע בגיד החזה",
+  "ts": 1797808740.3883445
  },
  "Mavs' Kyrie Irving (thumb fracture) cleared to play Wednesday vs. Nets": {
   "he": "קיירי ארווינג מהמאבריקס (שבר באגודל) קיבל אישור לשחק ביום רביעי נגד הנטס",
@@ -335,6 +355,10 @@
   "he": "כוכב הסיקסרס, ג'ואל אמביד, התעלם מדיווחים על כך שהוא עשוי להיות מועבר בקבוצה וקלע 30 נקודות בניצחון 111-108 על המאבריקס ביום חמישי.",
   "ts": 1797591596.9380553
  },
+ "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week": {
+  "he": "מקור: ג'ואל אמביד מה-76ers (קרסול) ייבדק מחדש בעוד שבוע",
+  "ts": 1797808737.1121354
+ },
  "Sources: 76ers' Jaylen Brown targeting Thursday vs. Mavs for return": {
   "he": "מקורות: ג'יילן בראון מה-76ers מכוון לחזור ביום חמישי נגד המאבס",
   "ts": 1797286015.9122124
@@ -430,6 +454,10 @@
  "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?": {
   "he": "הכוכב של הלייקרס קולע בממוצע 36, 7 ו-8, עם שיעור השימוש השלישי בגובהו בהיסטוריה של ה-NBA. גם אם דונצ'יץ' יוכל להמשיך לשחק בהצלחה בצורה הזו... האם הלייקרס בכלל צריכים לרצות שהוא יעשה זאת?",
   "ts": 1797599434.7221503
+ },
+ "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr. and is stripping them of two first-round picks.": {
+  "he": "ה-NBA מצא את הבאקס אשמים בעקיפת תקרת השכר כאשר הם חתמו מחדש עם גארי טרנט ג'וניור, והוא שולל מהם שתי בחירות בסיבוב הראשון.",
+  "ts": 1797808742.4566698
  },
  "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr., and it is stripping them of two first-round picks.": {
   "he": "ה-NBA מצא את הבאקס אשמים בעקיפת תקרת השכר כשהם חתמו מחדש עם גארי טרנט ג'וניור, והוא שולל מהם שתי בחירות בסיבוב הראשון.",
