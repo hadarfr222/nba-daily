@@ -139,6 +139,10 @@
   "he": "שיהיה לכולנו עונת טריידים שמחה ב-NBA! כדי לחגוג, אנחנו בוחנים את סדרי העדיפויות העליונים, את היעדים ואת נכסי הדראפט – ואת ההצעות של ESPN Trade Lab – עבור כל 30 הקבוצות.",
   "ts": 1797346636.161855
  },
+ "Has 'Grand Theft Auto VI' affected NBA performance leaguewide?": {
+  "he": "האם 'Grand Theft Auto VI' השפיע על הביצועים של ה-NBA בכל הליגה?",
+  "ts": 1797887615.6055875
+ },
  "Hawks' Jalen Johnson hurts left ankle, exits vs. Blazers": {
   "he": "ג'יילן ג'ונסון מהוקס נפצע בקרסול שמאל, ויוצא מהמשחק נגד הבלייזרס",
   "ts": 1797150497.653672
@@ -335,10 +339,6 @@
   "he": "ליאונרד מהראפטורס ייעדר חודשיים לאחר שעבר ניתוח בברך",
   "ts": 1797546142.0602708
  },
- "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.": {
-  "he": "ראסל ווסטברוק מחזיק בשיא ה-NBA למספר הטריפל-דאבלים הרב ביותר בקריירה. גלו מי עוד מצטרף אליו לרשימה.",
-  "ts": 1796651920.9145737
- },
  "Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets": {
   "he": "סקוטה ברנס משווה את שיא הראפטורס עם 54 נקודות, שיא הקריירה שלו, בניצחון 117-111 על ההורנטס",
   "ts": 1796704302.956028
@@ -507,6 +507,10 @@
   "he": "מעקב אחר השערוריות האחרונות והבולטות מאז שבית המשפט העליון ביטל את האיסור על הימורים בספורט.",
   "ts": 1796892452.0165312
  },
+ "Twenty NBA teams have seen their points-per-game average drop since the open-world game was released.": {
+  "he": "עבור עשרים קבוצות ב-NBA, ממוצע הנקודות למשחק ירד מאז ששוחרר המשחק בעולם הפתוח.",
+  "ts": 1797887616.500924
+ },
  "Ty Jerome, the Grizzlies' leading scorer this season at 21.9 points per game, will miss Tuesday's NBA Cup semifinal matchup against the Spurs with a hamstring strain.": {
   "he": "טיי ג'רום, הקלע המוביל של הגריזליס העונה עם 21.9 נקודות למשחק, יחמיץ את משחק חצי הגמר של גביע ה-NBA ביום שלישי נגד הספרס עקב מתיחה בשריר הירך האחורי.",
   "ts": 1796756165.7680082
@@ -551,17 +555,9 @@
   "he": "אנחנו מדרגים את העברות השחקנים הגדולות ביותר ב-NBA של העונה, כולל העסקה ששלחה את ג'יילן גרין לניו אורלינס ואת דז'ונטה מארי לפיניקס.",
   "ts": 1796975057.5004838
  },
- "What the Lakers need from their now-unquestioned No. 2: Austin Reaves": {
-  "he": "מה הלייקרס צריכים מהשחקן מספר 2 שלהם, שכעת אין עליו עוררין: אוסטין ריבס",
-  "ts": 1796651918.288934
- },
  "What to make of the early-season NBA injury wave: Theories, potential solutions": {
   "he": "מה אפשר להסיק מגלי הפציעות בתחילת העונה ב-NBA: תיאוריות, פתרונות אפשריים",
   "ts": 1796841885.1673646
- },
- "Which NBA players have the most triple-doubles of all time?": {
-  "he": "לאילו שחקני NBA יש הכי הרבה טריפל-דאבלים בכל הזמנים?",
-  "ts": 1796651920.1431444
  },
  "Which players benefit the most from the trade between the Pelicans and Nets?": {
   "he": "אילו שחקנים מרוויחים הכי הרבה מהטרייד בין הפליקנס לנטס?",
@@ -574,10 +570,6 @@
  "Why Luka Doncic's dominance is historic -- but dangerous": {
   "he": "מדוע השליטה של לוקה דונצ'יץ' היא היסטורית – אך מסוכנת",
   "ts": 1797599433.5754235
- },
- "With Luka Doncic on a historic pace and LeBron James gone, the Lakers and Reaves both know Reaves' role must expand for the team to have a chance to contend.": {
-  "he": "עם לוקה דונצ'יץ' בקצב היסטורי ולברון ג'יימס שאינו משחק, הלייקרס וריבס יודעים שחשיבותו של ריבס חייבת לגדול כדי שלקבוצה יהיה סיכוי להתחרות.",
-  "ts": 1796651919.3198183
  },
  "With NBA trade season underway, here's a look at every player who can and cannot be moved.": {
   "he": "בעונת העברות ה-NBA בעיצומה, הנה סקירה של כל השחקנים שאפשר ואסור להעביר.",
