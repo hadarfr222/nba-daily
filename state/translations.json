@@ -51,6 +51,10 @@
   "he": "ביילור שיירמן קולע 25 נקודות, הסלטיקס עוברים את הוויזארדס בתוצאה 134-103, ומקלקלים את החזרה של איי ג'יי דיבאנטסה",
   "ts": 1797346638.1486204
  },
+ "Bilodeau, Demin each score 19 as Nets to Trail Blazers 112-95": {
+  "he": "בילודו ודמין קולעים 19 נקודות כל אחד, והנטס מנצחים את הטרייל בלייזרס 112-95",
+  "ts": 1797935874.0111365
+ },
  "Bones Hyland scores 28 points, leading the Timberwolves past the Suns 131-119": {
   "he": "בונס היילנד קולע 28 נקודות, מוביל את הטימברוולבס לניצחון על הסאנס 131-119",
   "ts": 1797150499.1724534
@@ -70,10 +74,6 @@
  "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action": {
   "he": "ההפסד של הקאבס ב-50 נקודות מעורר פגישת צוות; הארדן קורא לפחות דיבורים, יותר מעשים",
   "ts": 1796975061.627793
- },
- "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win": {
-  "he": "קארי, \"האוצר הלאומי\", חוזר אחרי היעדרות של 9 משחקים, קולע 47 בניצחון הווריורס",
-  "ts": 1796712202.5049098
  },
  "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge": {
   "he": "משרד המשפטים: דיימון ג'ונס מכר מידע על פציעות מטיי לואו ללא ידיעתו של מאמן הקליפרס",
@@ -159,9 +159,9 @@
   "he": "ג'יילן ג'ונסון מהוקס נפצע בקרסול שמאל, ויוצא מהמשחק נגד הטרייל בלייזרס",
   "ts": 1797191246.0700157
  },
- "Heat rule Giannis Antetokounmpo out, lose Klay Thompson to rolled ankle": {
-  "he": "ההיט מאבדים את יאניס אנטטוקונמפו, ומאבדים את קליי תומפסון בגלל נקע בקרסול",
-  "ts": 1796704304.6696203
+ "Heat's Klay Thompson reaches 3,000 career 3-pointers": {
+  "he": "קליי תומפסון מההיט מגיע ל-3,000 שלשות בקריירה",
+  "ts": 1797935869.372685
  },
  "Injury-ravaged Thunder's Ajay Mitchell carried off with apparent leg injury": {
   "he": "אג'יי מיטשל מהת'אנדר, שסובל מפציעות רבות, פונה עם פציעה ברגל שנראית חמורה",
@@ -178,6 +178,22 @@
  "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win": {
   "he": "ג'ואל אמביד מצטיין עם 30 נקודות ומצהיר \"לא יעבירו אותי בטרייד\" אחרי הניצחון של הסיקסרס",
   "ts": 1797591595.883124
+ },
+ "Josh Hart warned that if the Knicks, now a game away from .500 after falling at Cleveland on Monday, don't turn it around, \"trades will be made.\"": {
+  "he": "ג'וש הארט הזהיר שאם הניקס, שנמצאים עכשיו משחק אחד מ-.500 אחרי שהפסידו בקליבלנד ביום שני, לא ישנו את המצב, \"יבוצעו טריידים\".",
+  "ts": 1797935867.0807257
+ },
+ "Josh Hart warns 'trades will be made' if Knicks don't improve": {
+  "he": "ג'וש הארט מזהיר ש\"יבוצעו טריידים\" אם הניקס לא ישתפרו",
+  "ts": 1797935866.2580621
+ },
+ "Klay Thompson made the 3,000th 3-pointer of his career Monday night, becoming the third player in NBA history to reach that number after former Warriors teammate Stephen Curry and James Harden of the Cavs.": {
+  "he": "קליי תומפסון קלע את השלשה ה-3,000 בקריירה שלו ביום שני בערב, והפך לשחקן השלישי בהיסטוריה של ה-NBA שהגיע למספר הזה אחרי חברו לשעבר לקבוצת הווריורס, סטפן קרי, וג'יימס הארדן מהקאבס.",
+  "ts": 1797935870.619531
+ },
+ "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time": {
+  "he": "קליי תומפסון עוקף את ריי אלן: מסעו של הקלע המדויק למקום השלישי בכל הזמנים",
+  "ts": 1797935872.4941726
  },
  "Kyrie Irving is considered day-to-day with a fracture in his left thumb, Mavericks coach Dusty May announced.": {
   "he": "קיירי ארווינג נמצא במעקב יומיומי עקב שבר באגודל שמאל, הודיע מאמן המאבריקס, דאסטי מיי.",
@@ -347,17 +363,9 @@
   "he": "ליאונרד מהראפטורס ייעדר חודשיים לאחר שעבר ניתוח בברך",
   "ts": 1797546142.0602708
  },
- "Scottie Barnes equals Raptors record with career-high 54 points in 117-111 win over Hornets": {
-  "he": "סקוטה ברנס משווה את שיא הראפטורס עם 54 נקודות, שיא הקריירה שלו, בניצחון 117-111 על ההורנטס",
-  "ts": 1796704302.956028
- },
- "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.": {
-  "he": "סקוטי בארנס השווה את שיא הקבוצה של הראפטורס עם 54 נקודות, ועזר לטורונטו לנצח את ההורנטס ביום שני בערב.",
-  "ts": 1796704300.6531575
- },
- "Scottie Barnes ties Raptors' record with 54 points in win": {
-  "he": "סקוטי בארנס משווה את שיא הרפטורס עם 54 נקודות בניצחון",
-  "ts": 1796704299.6863086
+ "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.": {
+  "he": "ראסל ווסטברוק מחזיק בשיא ה-NBA למספר הטריפל-דאבלים הרב ביותר בקריירה. גלו מי עוד מצטרף אליו לרשימה.",
+  "ts": 1797935868.7076619
  },
  "Shams' Inside Pass: NBA buzz on Anthony Davis, Pelicans, expansion, trades": {
   "he": "המעבר הפנימי של שאמס: הבאז של ה-NBA על אנתוני דייוויס, הפליקנס, הרחבה, טריידים",
@@ -435,14 +443,6 @@
   "he": "דילן הארפר וקלדון ג'ונסון מספרס ניצחו בחצי גמר גביע ה-NBA וסיימו את המשחק עם פציעות",
   "ts": 1796841887.04962
  },
- "Stephen Curry scores 47 in his return from injury and the Warriors hold off the Pelicans 120-119": {
-  "he": "סטפן קרי קולע 47 נקודות בחזרתו מפציעה והווריורס מנצחים את הפליקנס 120-119",
-  "ts": 1796704301.4430647
- },
- "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.": {
-  "he": "סטיבן קרי, שחזר אחרי היעדרות של תשעה משחקים עקב קרע בשריר האלכסוני הימני, קלע 47 נקודות ביום שני בערב, וגולדן סטייט ווריורס עמדו מול ציון וויליאמסון התוקפני וניו אורלינס פליקנס וניצחו אותם בתוצאה 120-119 בסמודי קינג סנטר.",
-  "ts": 1796712204.9209003
- },
  "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA": {
   "he": "השעיות, מעצרים ואסרות: שערוריות הימורים בספורט מאז ביטול חוק PASPA",
   "ts": 1796892451.1410537
@@ -458,10 +458,6 @@
  "The Hawks ruled Jalen Johnson out due to a left ankle injury he suffered in the first quarter of Saturday's game against the Trail Blazers.": {
   "he": "ההוקס פסלו את ג'יילן ג'ונסון עקב פציעה בקרסול שמאל שסבל ממנה ברבע הראשון של משחק יום שבת נגד הטרייל בלייזרס.",
   "ts": 1797150498.4281478
- },
- "The Heat ruled out Giannis Antetokounmpo for Monday's 138-110 loss to the Pacers because of left toe soreness, then lost Klay Thompson during the game because of a rolled left ankle.": {
-  "he": "ההיט פסלו את יאניס אנטטוקומפו ממשחק ההפסד ביום שני 138-110 לפייסרס בגלל כאבים באצבע ברגל שמאל, ואז איבדו את קליי תומפסון במהלך המשחק בגלל נקע בקרסול שמאל.",
-  "ts": 1796704305.5903184
  },
  "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?": {
   "he": "הכוכב של הלייקרס קולע בממוצע 36, 7 ו-8, עם שיעור השימוש השלישי בגובהו בהיסטוריה של ה-NBA. גם אם דונצ'יץ' יוכל להמשיך לשחק בהצלחה בצורה הזו... האם הלייקרס בכלל צריכים לרצות שהוא יעשה זאת?",
@@ -490,6 +486,10 @@
  "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.": {
   "he": "הנגטס מעבירים את אהרון גורדון, זיק ננאג'י, בחירת סיבוב ראשון ב-2031 ובחירת סיבוב שני לקליפרס תמורת רוי האצ'ימורה, דרק ג'ונס ג'וניור וקריס דאן.",
   "ts": 1797502658.0018601
+ },
+ "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.": {
+  "he": "הקלע ללא כדור המסוכן ביותר בהיסטוריה של ה-NBA עבר זה עתה את ריי אלן והגיע למקום השלישי ברשימת הקלעים לשלוש נקודות בכל הזמנים.",
+  "ts": 1797935873.292002
  },
  "The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs": {
   "he": "שבעת שחקני ה-NBA המרתקים ביותר לקראת מועד הסיום של חלון ההעברות, הפלייאוף של 2027",
@@ -567,6 +567,10 @@
   "he": "מה אפשר להסיק מגלי הפציעות בתחילת העונה ב-NBA: תיאוריות, פתרונות אפשריים",
   "ts": 1796841885.1673646
  },
+ "Which NBA players have the most triple-doubles of all time?": {
+  "he": "לאילו שחקני NBA יש הכי הרבה טריפל-דאבלים בכל הזמנים?",
+  "ts": 1797935867.863096
+ },
  "Which players benefit the most from the trade between the Pelicans and Nets?": {
   "he": "אילו שחקנים מרוויחים הכי הרבה מהטרייד בין הפליקנס לנטס?",
   "ts": 1797025627.2199445
@@ -619,16 +623,8 @@
   "he": "— השחקן המתחיל יאקסל לנדבורג קלע 27 נקודות, סטפן קרי הוסיף 24 נקודות במשחק השלישי שלו מאז חזר מפציעה, וגולדן סטייט ווריורס פתחו סדרת משחקי חוץ בת חמישה משחקים עם ניצחון 116-106 על קליבלנד קאבלירס, שנמצאת בתקופה חלשה, בשבת בלילה.",
   "ts": 1797150502.1620042
  },
- "— Scottie Barnes matched a Toronto record with 54 points and the Raptors beat Charlotte 117-11 on Monday night, handing the struggling Hornets their ninth straight road loss.": {
-  "he": "— סקוטי בארנס השווה שיא של טורונטו עם 54 נקודות, והראפטורס ניצחו את שארלוט 117-111 ביום שני בלילה, והנחיתו על ההורנטס המתקשים את ההפסד התשיעי שלהם ברציפות בחוץ.",
-  "ts": 1796704303.8879535
- },
- "— Scottie Barnes matched a Toronto record with 54 points and the Raptors beat Charlotte 117-111 on Monday night, handing the struggling Hornets their ninth straight road loss.": {
-  "he": "— סקוטי בארנס השווה את שיא טורונטו עם 54 נקודות, והראפטורס ניצחו את שארלוט בתוצאה 117-111 ביום שני בלילה, והנחיתו על ההורנטס המתקשים את ההפסד התשיעי ברציפות שלהם במשחק חוץ.",
-  "ts": 1796712205.9171863
- },
- "— Stephen Curry scored 47 points in his return from a nine-game absence, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 on Monday night.": {
-  "he": "— סטפן קרי קלע 47 נקודות בחזרתו לאחר היעדרות של תשעה משחקים, וגולדן סטייט ווריורס עמדו בפני ציון וויליאמסון התוקפני וניצחו את ניו אורלינס פליקנס בתוצאה 120-119 ביום שני בלילה.",
-  "ts": 1796704302.2836554
+ "— Tyler Bilodeau scored a career-high 19 points and Egor Demin also had 19 as the Brooklyn Nets defeated the Portland Trail Blazers 112-95 on Monday night.": {
+  "he": "— טיילר בילודו קלע 19 נקודות, שיא בקריירה שלו, ואגור דמין קלע גם הוא 19 נקודות, כשברוקלין נטס ניצחה את פורטלנד טרייל בלייזרס בתוצאה 112-95 ביום שני בלילה.",
+  "ts": 1797935875.0841062
  }
 }
