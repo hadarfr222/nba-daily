@@ -71,6 +71,10 @@
   "he": "בריאן וינדהורסט וטים מקמהון בוחנים את שוקי העברות השחקנים סביב אד, זייון ועוד שישה כוכבים.",
   "ts": 1797025629.7339008
  },
+ "Bucks fire GM Jon Horst in wake of suspension over Gary Trent Jr. deal": {
+  "he": "הבאקס מפטרים את המנהל הכללי ג'ון הורסט בעקבות ההשעיה בגין עסקת גארי טרנט ג'וניור",
+  "ts": 1798022346.826969
+ },
  "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action": {
   "he": "ההפסד של הקאבס ב-50 נקודות מעורר פגישת צוות; הארדן קורא לפחות דיבורים, יותר מעשים",
   "ts": 1796975061.627793
@@ -122,10 +126,6 @@
  "Grizzlies rookie Cameron Boozer returned for Monday night's game against the New Orleans Pelicans after missing a month due to a right ankle sprain.": {
   "he": "השחקן המתחיל של הגריזליס, קמרון ביוזר, חזר למשחק ביום שני בערב נגד ניו אורלינס פליקנס לאחר שהחמיץ חודש בגלל נקע בקרסול ימין.",
   "ts": 1797904938.879851
- },
- "Grizzlies without Ty Jerome, Jerami Grant in NBA Cup semifinal vs. Spurs": {
-  "he": "הגריזליס ללא טיי ג'רום, ג'רמי גרנט בחצי גמר גביע ה-NBA נגד הספרס",
-  "ts": 1796791178.4363174
  },
  "Grizzlies' Cameron Boozer back from ankle sprain vs. Pelicans": {
   "he": "קמרון ביוזר מהגריזליס חוזר אחרי נקע בקרסול נגד הפליקנס",
@@ -251,13 +251,9 @@
   "he": "קיירי ארווינג מהמאבריקס סובל משבר באגודל, אך לא יזדקק לניתוח",
   "ts": 1797101081.870427
  },
- "Memphis Grizzlies guard Ty Jerome and forward Jerami Grant will miss Tuesday's NBA Cup semifinal against the San Antonio Spurs, the team announced.": {
-  "he": "הקבוצה הודיעה כי הגארד של ממפיס גריזליס, טיי ג'רום, והפורוורד ג'רמי גרנט יפספסו את חצי גמר גביע ה-NBA ביום שלישי נגד סן אנטוניו ספרס.",
-  "ts": 1796791179.2907317
- },
  "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season": {
-  "he": "הבאז של ה-NBA: העדכונים האחרונים בנושא טריידים, חדשות, שינויים בסגלים ומידע על עונת 2026-2027",
-  "ts": 1796791180.053841
+  "he": "הבאז של ה-NBA: העדכונים האחרונים על טריידים, חדשות, שינויים בסגלים ומידע על עונת 2026-2027",
+  "ts": 1798022348.6991704
  },
  "NBA trade deadline: Every player who can and cannot be dealt": {
   "he": "מועד אחרון לטריידים ב-NBA: כל השחקנים שאפשר ואסור לסחור בהם",
@@ -419,17 +415,9 @@
   "he": "הגארד של הספרס, דיארון פוקס, הורחק ממשחק האליפות של גביע ה-NBA לאחר שנפצע בשריר הירך האחורי הימני שלו ברבע השלישי.",
   "ts": 1797101085.1629136
  },
- "Spurs guard Dylan Harper injured his right ankle in the first quarter of Tuesday night's NBA Cup semifinal against the Grizzlies and was ruled out for the remainder of the game.": {
-  "he": "הגארד של הספרס, דילן הארפר, נפצע בקרסול ימין ברבע הראשון של חצי גמר גביע ה-NBA ביום שלישי בערב נגד הגריזליס, והושבת לשארית המשחק.",
-  "ts": 1796791177.7213876
- },
  "Spurs guard Dylan Harper injured his right ankle in the first quarter of Tuesday night's NBA Cup semifinal against the Grizzlies and was ruled out. Forward Keldon Johnson also sustained a right hamstring injury in the fourth quarter.": {
   "he": "הגארד של הספרס, דילן הארפר, נפצע בקרסול ימין ברבע הראשון של חצי גמר גביע ה-NBA ביום שלישי בערב נגד הגריזליס והושבת. גם הפורוורד קלדון ג'ונסון סבל מפציעה בשריר הירך האחורי הימני ברבע הרביעי.",
   "ts": 1796841888.1488686
- },
- "Spurs' Dylan Harper ruled out of NBA Cup semifinal with ankle injury": {
-  "he": "דילן הארפר מספרס לא ישחק בחצי גמר גביע ה-NBA עקב פציעה בקרסול",
-  "ts": 1796791176.6371899
  },
  "Spurs' Dylan Harper, Keldon Johnson exit NBA Cup semifinal win with injuries": {
   "he": "דילן הארפר וקלדון ג'ונסון מספרס ניצחו בחצי גמר גביע ה-NBA וסיימו את המשחק עם פציעות",
@@ -454,6 +442,10 @@
  "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?": {
   "he": "הכוכב של הלייקרס קולע בממוצע 36, 7 ו-8, עם שיעור השימוש השלישי בגובהו בהיסטוריה של ה-NBA. גם אם דונצ'יץ' יוכל להמשיך לשחק בהצלחה בצורה הזו... האם הלייקרס בכלל צריכים לרצות שהוא יעשה זאת?",
   "ts": 1797599434.7221503
+ },
+ "The Milwaukee Bucks fired general manager Jon Horst on Tuesday in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.": {
+  "he": "קבוצת מילווקי באקס פיטרה את המנהל הכללי ג'ון הורסט ביום שלישי בעקבות ההשעיה שלו על ידי ה-NBA בגין עסקה שנועדה לעקוף את תקרת השכר.",
+  "ts": 1798022347.8544207
  },
  "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr. and is stripping them of two first-round picks.": {
   "he": "ה-NBA מצא את הבאקס אשמים בעקיפת תקרת השכר כאשר הם חתמו מחדש עם גארי טרנט ג'וניור, והוא שולל מהם שתי בחירות בסיבוב הראשון.",
