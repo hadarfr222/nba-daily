@@ -83,6 +83,14 @@
   "he": "ההפסד של הקאבס ב-50 נקודות מעורר פגישת צוות; הארדן קורא לפחות דיבורים, יותר מעשים",
   "ts": 1796975061.627793
  },
+ "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season": {
+  "he": "הקליפרס מקלקלים את ערב הציון דרך של סטפן קרי עם הניצחון השישי שלהם העונה",
+  "ts": 1798109285.4647794
+ },
+ "Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings": {
+  "he": "39 הנקודות של קופר פלאג ו-15 האסיסטים, שיא הקריירה שלו, עוזרים למאבריקס לצאת עם ניצחון 117-111 על הקינגס",
+  "ts": 1798109287.158564
+ },
  "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge": {
   "he": "משרד המשפטים: דיימון ג'ונס מכר מידע על פציעות מטיי לואו ללא ידיעתו של מאמן הקליפרס",
   "ts": 1797410745.9153936
@@ -218,6 +226,14 @@
  "Lakers star Luka Doncic (calf) to miss game vs. Pelicans": {
   "he": "כוכב הלייקרס לוקה דונצ'יץ' (שריר התאומים) יחמיץ את המשחק נגד הפליקנס",
   "ts": 1797238661.3284988
+ },
+ "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said.": {
+  "he": "הכוכב של הלייקרס, לוקה דונצ'יץ', סבל מחבלה בשריר הארבע-ראשי הימני במשחק נגד הנאגטס, מה שסיים את הערב שלו מוקדם מהצפוי ביום רביעי, כך מסרה הקבוצה.",
+  "ts": 1798109284.8259974
+ },
+ "Lakers' Luka Doncic injures right quad against Nuggets": {
+  "he": "לוקה דונצ'יץ' מהלייקרס נפצע בשריר הארבע-ראשי הימני במשחק נגד הנאגטס",
+  "ts": 1798109283.6827896
  },
  "Luka Doncic had a historic return to the Lakers lineup Wednesday, personally outscoring the Timberwolves 31-30 in the first quarter.": {
   "he": "לוקה דונצ'יץ' חזר באופן היסטורי לסגל של הלייקרס ביום רביעי, והשיג לבדו יותר נקודות מהטימברוולבס – 31 לעומת 30 – ברבע הראשון.",
@@ -415,10 +431,6 @@
   "he": "הגארד של הספרס, דיארון פוקס, הורחק ממשחק האליפות של גביע ה-NBA לאחר שנפצע בשריר הירך האחורי הימני שלו ברבע השלישי.",
   "ts": 1797101085.1629136
  },
- "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA": {
-  "he": "השעיות, מעצרים ואסרות: שערוריות הימורים בספורט מאז ביטול חוק PASPA",
-  "ts": 1796892451.1410537
- },
  "The Bucks have fired general manager Jon Horst in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.": {
   "he": "הבאקס פיטרו את המנהל הכללי ג'ון הורסט בעקבות ההשעיה שלו על ידי ה-NBA בגין עסקה שנועדה לעקוף את תקרת השכר.",
   "ts": 1798053215.485609
@@ -483,13 +495,13 @@
   "he": "הת'אנדר מאבדים את אג'יי מיטשל לעונה בגלל קרע ברצועה הצולבת הקדמית וב-MCL",
   "ts": 1797716062.1823962
  },
+ "Thunder outlast the Zion Williamson-less Pelicans 108-98": {
+  "he": "הת'אנדר ניצחו את הפליקנס ללא זאיון וויליאמסון 108-98",
+  "ts": 1798109288.680129
+ },
  "Tobias Harris is expected to make his Spurs debut Sunday against the Clippers after missing the start of the season because of a strained left calf, sources told ESPN.": {
   "he": "לפי מקורות שסיפרו ל-ESPN, טוביאס האריס צפוי לערוך את הופעת הבכורה שלו בספרס ביום ראשון נגד הקליפרס, לאחר שהחמיץ את פתיחת העונה בגלל מתיחה בשריר התאומים השמאלי.",
   "ts": 1797150496.9674501
- },
- "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.": {
-  "he": "מעקב אחר השערוריות האחרונות והבולטות מאז שבית המשפט העליון ביטל את האיסור על הימורים בספורט.",
-  "ts": 1796892452.0165312
  },
  "Twenty NBA teams have seen their points-per-game average drop since the open-world game was released.": {
   "he": "עבור עשרים קבוצות ב-NBA, ממוצע הנקודות למשחק ירד מאז ששוחרר המשחק בעולם הפתוח.",
@@ -563,9 +575,21 @@
   "he": "בעונת העברות ה-NBA בעיצומה, הנה סקירה של כל השחקנים שאפשר ואסור להעביר.",
   "ts": 1797382656.8655784
  },
+ "Wizards center Anthony Davis missed Wednesday night's loss to Cleveland with mid-back soreness after his status was downgraded shortly before tipoff.": {
+  "he": "הסנטר של הוושינגטון וויזארדס, אנתוני דייוויס, החמיץ את ההפסד ביום רביעי בערב לקליבלנד בגלל כאבים באמצע הגב, לאחר שמצבו הורד בדירוג זמן קצר לפני פתיחת המשחק.",
+  "ts": 1798109290.6218388
+ },
  "Yaxel Lendeborg scores 27, Stephen Curry 24 as Warriors roll to 116-106 win over slumping Cavaliers": {
   "he": "יאקסל לנדבורג קולע 27 נקודות, סטפן קרי 24 נקודות, והווריורס משיגים ניצחון 116-106 על הקאבלירס שנמצאים במשבר",
   "ts": 1797150500.926638
+ },
+ "— Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday.": {
+  "he": "— אהרון גורדון קלע 19 נקודות במשחקו השני עבור לוס אנג'לס, והקליפרס קלקלו את הערב ההיסטורי של סטפן קרי עם ניצחונם השישי העונה, כשניצחו את גולדן סטייט ווריורס בתוצאה 114-109 ביום רביעי.",
+  "ts": 1798109286.4684708
+ },
+ "— Aday Mara scored a career-high 25 points off the bench, Jared McCain added 22 and the Oklahoma City Thunder outlasted the Zion Williamson-less New Orleans Pelicans 108-98 on Wednesday night.": {
+  "he": "— אדיי מארה קלע 25 נקודות מהספסל, שיא בקריירה שלו, ג'ארד מקיין הוסיף 22 נקודות, ואוקלהומה סיטי ת'אנדר גברה על ניו אורלינס פליקנס, ששיחקה ללא זייון וויליאמסון, בתוצאה 108-98 ביום רביעי בלילה.",
+  "ts": 1798109289.7108238
  },
  "— Austin Reaves had 31 points and 10 assists, Quentin Grimes added 19 points and the Los Angeles Lakers overcame Luka Doncic's latest injury absence for a 111-103 victory over the New Orleans Pelicans on Monday night.": {
   "he": "— אוסטין ריבס קלע 31 נקודות ומסר 10 אסיסטים, קוונטין גריימס הוסיף 19 נקודות והלוס אנג'לס לייקרס התגברו על היעדרותו של לוקה דונצ'יץ' עקב פציעתו האחרונה וניצחו את ניו אורלינס פליקנס בתוצאה 111-103 ביום שני בלילה.",
@@ -578,6 +602,10 @@
  "— Bones Hyland scored 28 points, Zyon Pullin added a career-high 25 and the Minnesota Timberwolves never trailed in a 131-119 victory over the Phoenix Suns on Saturday night.": {
   "he": "— בונס היילנד קלע 28 נקודות, זיאון פולין הוסיף 25 נקודות, שיא בקריירה שלו, ומינסוטה טימברוולבס לא פיגרו אף פעם בדרך לניצחון 131-119 על פיניקס סאנס בשבת בלילה.",
   "ts": 1797150500.150648
+ },
+ "— Cooper Flagg put up 39 points, 15 assists and seven rebounds and Caleb Martin had 26 points as the Dallas Mavericks defeated the Sacramento Kings 117-111 on Wednesday.": {
+  "he": "— קופר פלאג קלע 39 נקודות, מסר 15 אסיסטים ולקח שבעה ריבאונדים, וקיילב מרטין קלע 26 נקודות, כשדאלאס מאבריקס ניצחה את סקרמנטו קינגס בתוצאה 117-111 ביום רביעי.",
+  "ts": 1798109288.005486
  },
  "— Franz Wagner scored 18 points before leaving with a sprained left ankle, Jalen Suggs had 22 points and the Orlando Magic beat Philadelphia 118-100 on Saturday night, a season-high third straight loss for the 76ers.": {
   "he": "— פרנץ ואגנר קלע 18 נקודות לפני שעזב עם נקע בקרסול שמאל, ג'יילן סאגס קלע 22 נקודות ואורלנדו מג'יק ניצחה את פילדלפיה 118-100 בשבת בלילה, ההפסד השלישי ברציפות של ה-76ers העונה.",
