@@ -147,10 +147,6 @@
   "he": "האם 'Grand Theft Auto VI' השפיע על הביצועים של ה-NBA בכל הליגה?",
   "ts": 1797887615.6055875
  },
- "Hawks' Jalen Johnson hurts left ankle, exits vs. Trail Blazers": {
-  "he": "ג'יילן ג'ונסון מהוקס נפצע בקרסול שמאל, ויוצא מהמשחק נגד הטרייל בלייזרס",
-  "ts": 1797191246.0700157
- },
  "Heat's Klay Thompson reaches 3,000 career 3-pointers": {
   "he": "קליי תומפסון מההיט מגיע ל-3,000 שלשות בקריירה",
   "ts": 1797935869.372685
@@ -419,10 +415,6 @@
   "he": "הסלטיקס חידשו את החוזה של נשיא פעילויות הכדורסל, בראד סטיבנס, להארכה של מספר שנים, ובכך המשיכו את הקשר שלו למועדון לעונה ה-15 ואילך.",
   "ts": 1797530382.9341407
  },
- "The Hawks ruled Jalen Johnson out due to a left ankle injury he suffered in the first quarter against the Trail Blazers.": {
-  "he": "ההוקס פסלו את ג'יילן ג'ונסון עקב פציעה בקרסול שמאל שספג ברבע הראשון נגד הטרייל בלייזרס.",
-  "ts": 1797191246.9847908
- },
  "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?": {
   "he": "הכוכב של הלייקרס קולע בממוצע 36, 7 ו-8, עם שיעור השימוש השלישי בגובהו בהיסטוריה של ה-NBA. גם אם דונצ'יץ' יוכל להמשיך לשחק בהצלחה בצורה הזו... האם הלייקרס בכלל צריכים לרצות שהוא יעשה זאת?",
   "ts": 1797599434.7221503
@@ -446,6 +438,10 @@
  "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.": {
   "he": "הנגטס מעבירים את אהרון גורדון, זיק ננאג'י, בחירת סיבוב ראשון ב-2031 ובחירת סיבוב שני לקליפרס תמורת רוי האצ'ימורה, דרק ג'ונס ג'וניור וקריס דאן.",
   "ts": 1797502658.0018601
+ },
+ "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.": {
+  "he": "הספרס פסלו את ויקטור וומבניאמה ממשחק נגד ההוקס עקב נקע בקרסול שמאל שסבל ממנו ביום חג המולד במשחק נגד הניקס.",
+  "ts": 1798401365.4249628
  },
  "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.": {
   "he": "הקלע ללא כדור המסוכן ביותר בהיסטוריה של ה-NBA עבר זה עתה את ריי אלן והגיע למקום השלישי ברשימת הקלעים לשלוש נקודות בכל הזמנים.",
@@ -486,6 +482,10 @@
  "Utah Jazz rookie guard Darryn Peterson is expected to miss one to two weeks due to a strained groin, sources told ESPN.": {
   "he": "לפי מקורות שסיפרו ל-ESPN, הגארד הרוקי של יוטה ג'אז, דארין פיטרסון, צפוי להיעדר במשך שבוע עד שבועיים עקב מתיחה במפשעה.",
   "ts": 1797382660.0901186
+ },
+ "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain": {
+  "he": "ויקטור וומבניאמה יישב בחוץ במשחק נגד ההוקס לאחר שנקע את הקרסול ביום חג המולד",
+  "ts": 1798401364.6077268
  },
  "Washington Wizards center Anthony Davis is missing Wednesday night's game against the Cleveland Cavaliers with mid-back soreness after his status was downgraded shortly before tipoff.": {
   "he": "הסנטר של וושינגטון וויזארדס, אנתוני דייוויס, נעדר ממשחק יום רביעי בערב נגד קליבלנד קאבלירס עקב כאבים באמצע הגב, לאחר שמצבו הורד בדירוג זמן קצר לפני פתיחת המשחק.",
