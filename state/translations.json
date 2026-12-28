@@ -15,10 +15,6 @@
   "he": "הסנטר של ה-76ers, ג'ואל אמביד, לא ישחק במשחק ביום שני נגד שרלוט הורנטס עקב נקע בקרסול שמאל/חבלה בעצם, ומצבו ייבדק מחדש בעוד שבוע.",
   "ts": 1797808738.2041116
  },
- "76ers forward Jaylen Brown is targeting Thursday's game against the Mavericks for his return from a left hamstring injury that has kept him out since Nov. 25.": {
-  "he": "ג'יילן בראון, הפורוורד של ה-76ers, מכוון לחזור למשחק ביום חמישי נגד המאבריקס לאחר פציעה בשריר הירך האחורי השמאלי שהשביתה אותו מאז ה-25 בנובמבר.",
-  "ts": 1797286017.064019
- },
  "76ers rule out LeBron James (lower back) vs. Clippers": {
   "he": "ה-76ers פוסלים את לברון ג'יימס (חלק תחתון של הגב) נגד הקליפרס",
   "ts": 1798414760.067108
@@ -283,6 +279,10 @@
   "he": "קיירי ארווינג מהמאבריקס (שבר באגודל) קיבל אישור לשחק ביום רביעי נגד הנטס",
   "ts": 1797449678.297886
  },
+ "Minnesota Timberwolves forward Jonathan Kuminga is expected to miss three to four weeks with an AC joint sprain in his right shoulder, league sources told ESPN's Shams Charania.": {
+  "he": "מקורות בליגה אמרו לשמס צ'רניה מ-ESPN כי הפורוורד של מינסוטה טימברוולבס, ג'ונתן קומינגה, צפוי להיעדר שלושה עד ארבעה שבועות עקב נקע במפרק האקרומיאו-קלוויקולרי בכתף ימין שלו.",
+  "ts": 1798498263.9436507
+ },
  "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season": {
   "he": "הבאז של ה-NBA: העדכונים האחרונים על טריידים, חדשות, שינויים בסגלים ומידע על עונת 2026-2027",
   "ts": 1798022348.6991704
@@ -387,10 +387,6 @@
   "he": "מקור: ג'ואל אמביד מה-76ers (קרסול) ייבדק מחדש בעוד שבוע",
   "ts": 1797808737.1121354
  },
- "Sources: 76ers' Jaylen Brown targeting Thursday vs. Mavs for return": {
-  "he": "מקורות: ג'יילן בראון מה-76ers מכוון לחזור ביום חמישי נגד המאבס",
-  "ts": 1797286015.9122124
- },
  "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role": {
   "he": "מקורות: דמר דרוזן, הנאגטס בוחנים פרידה על רקע תסכול מתפקידו",
   "ts": 1798156914.31345
@@ -403,6 +399,10 @@
   "he": "מקורות: ניקולה יוקיץ' הוא היחיד בנאגטס שאינו ניתן להחלפה במשא ומתן על טריידים",
   "ts": 1797382657.5823052
  },
+ "Sources: Nuggets granting veteran DeMar DeRozan his release": {
+  "he": "מקורות: הנאגטס משחררים את הוותיק דמר דרוזן",
+  "ts": 1798498264.592672
+ },
  "Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain": {
   "he": "מקורות: טייריס האליברטון מהפייסרס יחמיץ תקופה ממושכת עקב מתיחה בשריר הירך האחורי",
   "ts": 1797636632.1831474
@@ -414,6 +414,10 @@
  "Sources: Trent to sign with Blazers after release from Bucks": {
   "he": "מקורות: טרנט יחתום אצל הבלייזרס לאחר שוחרר מהבאקס",
   "ts": 1798242626.7948813
+ },
+ "Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain": {
+  "he": "מקורות: הוולבס מצפים שקומינגה יחמיץ 3 עד 4 שבועות עקב נקע בכתף",
+  "ts": 1798498262.7064998
  },
  "The Bucks have fired general manager Jon Horst in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.": {
   "he": "הבאקס פיטרו את המנהל הכללי ג'ון הורסט בעקבות ההשעיה שלו על ידי ה-NBA בגין עסקה שנועדה לעקוף את תקרת השכר.",
@@ -442,6 +446,10 @@
  "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr., and it is stripping them of two first-round picks.": {
   "he": "ה-NBA מצא את הבאקס אשמים בעקיפת תקרת השכר כשהם חתמו מחדש עם גארי טרנט ג'וניור, והוא שולל מהם שתי בחירות בסיבוב הראשון.",
   "ts": 1797744537.3314874
+ },
+ "The Nuggets are granting veteran wing DeMar DeRozan his release, league sources told ESPN's Shams Charania, ending the partnership less than halfway through DeRozan's lone season in Denver.": {
+  "he": "הנאגטס משחררים את שחקן האגף הוותיק דמר דרוזן, כך אמרו מקורות בליגה לשמס צ'רניה מ-ESPN, ובכך מסיימים את השותפות פחות ממחצית הדרך בעונתו היחידה של דרוזן בדנוור.",
+  "ts": 1798498265.6441977
  },
  "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.": {
   "he": "הנגטס מעבירים את ארון גורדון, זיק ננאג'י, בחירת סיבוב ראשון לשנת 2031 ובחירת סיבוב שני לשנת 2032 לקליפרס תמורת רוי האצ'ימורה, דרק ג'ונס ג'וניור וקריס דאן.",
