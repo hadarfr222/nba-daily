@@ -27,10 +27,6 @@
   "he": "ה-76ers פוסלים את לברון, אמביד נגד הסאנס; בראון כבר לא ברשימת הפצועים",
   "ts": 1798678687.986707
  },
- "76ers' Nick Nurse dismisses Joel Embiid trade narrative amid Anthony Davis rumor": {
-  "he": "ניק נרס מה-76ers דוחה את הנרטיב של טרייד על ג'ואל אמביד על רקע השמועות לגבי אנתוני דייוויס",
-  "ts": 1797470537.111376
- },
  "Aaron Gordon 'caught off guard' by trade to Clippers; Rui Hachimura scores 23": {
   "he": "ארון גורדון 'הופתע' מהטרייד לקליפרס; רוי האצ'ימורה קלע 23 נקודות",
   "ts": 1797967955.812208
@@ -355,10 +351,6 @@
   "he": "נאז ריד, אחרי 26 משחקים בתקופתו בהורנטס, רוצה להישאר בשארלוט",
   "ts": 1797700466.1077201
  },
- "Nick Nurse dismissed the narrative that the 76ers are looking to trade Joel Embiid, adding that \"all kinds of stars\" are included in trade rumors every season.": {
-  "he": "ניק נרס דחה את הטענה ש-76ers מחפשים להעביר את ג'ואל אמביד בטרייד, והוסיף ש\"כל מיני כוכבים\" נכללים בשמועות על טריידים בכל עונה.",
-  "ts": 1797470538.0560505
- },
  "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.": {
   "he": "המאמן של הנאגטס, דיוויד אדלמן, עדיין היה קצת מזועזע יום אחרי שארון גורדון, שעזר לדנבר לזכות בתואר ה-NBA הראשון והיחיד שלה, הועבר בטרייד לקליפרס ביום רביעי בלילה.",
   "ts": 1797572658.4863458
@@ -387,6 +379,14 @@
   "he": "כוכב הפייסרס, טייריס האליברטון, יחמיץ תקופה ממושכת עקב החמרה במתיחה בשריר הירך האחורי השמאלי שלו, כך אמרו מקורות לשמס צ'רניה מ-ESPN.",
   "ts": 1797636633.179929
  },
+ "Pistons center Jalen Duren returned from a six-game absence to play 16 minutes in Wednesday night's 115-97 win over the New Orleans Pelicans.": {
+  "he": "הסנטר של הפיסטונס, ג'יילן דיורן, חזר אחרי היעדרות של שישה משחקים כדי לשחק 16 דקות בניצחון 115-97 על ניו אורלינס פליקנס ביום רביעי בערב.",
+  "ts": 1798700544.4643185
+ },
+ "Pistons center Jalen Duren returns from injury vs. Pelicans": {
+  "he": "הסנטר של הפיסטונס, ג'יילן דיורן, חוזר מפציעה נגד הפליקנס",
+  "ts": 1798700543.5937386
+ },
  "Pistons center Jalen Duren to return Wednesday vs. Pelicans": {
   "he": "הסנטר של הפיסטונס, ג'יילן דיורן, ישוב לשחק ביום רביעי נגד הפליקנס",
   "ts": 1798678683.2355142
@@ -414,6 +414,10 @@
  "Raptors' Leonard out two months after undergoing knee procedure": {
   "he": "ליאונרד מהראפטורס ייעדר חודשיים לאחר שעבר ניתוח בברך",
   "ts": 1797546142.0602708
+ },
+ "Rockets' Kevin Durant, Fred VanVleet sit out loss to Warriors": {
+  "he": "קווין דוראנט ופרד ואן-וולט מהרוקטס לא שיחקו בהפסד לווריורס",
+  "ts": 1798700542.02806
  },
  "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors": {
   "he": "קווין דוראנט ופרד ואן-וולט מהרוקטס ייעדרו ביום רביעי מהמשחק נגד הווריורס",
@@ -515,6 +519,10 @@
   "he": "הנגטס שחררו את שחקן האגף הוותיק דמר דרוזן ביום שני, ובכך סיימו את השותפות פחות מחצי עונה לתוך העונה היחידה של דרוזן בדנוור.",
   "ts": 1798512756.530192
  },
+ "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) didn't play in Wednesday's loss to the Warriors.": {
+  "he": "הרוקטס פסלו את קווין דוראנט (מנוחה) ופרד ואן-וולט (טיפול בפציעה בברך ימין) לא שיחק בהפסד לוריורס ביום רביעי.",
+  "ts": 1798700542.919851
+ },
  "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) from Wednesday's matchup against the Warriors.": {
   "he": "הרוקטס פסלו את קווין דוראנט (מנוחה) ואת פרד ואן-פליט (טיפול בפציעה בברך ימין) מהמשחק ביום רביעי נגד הווריורס.",
   "ts": 1798678685.7495224
@@ -522,6 +530,10 @@
  "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.": {
   "he": "הספרס פסלו את ויקטור וומבניאמה ממשחק נגד ההוקס עקב נקע בקרסול שמאל שסבל ממנו ביום חג המולד במשחק נגד הניקס.",
   "ts": 1798401365.4249628
+ },
+ "The Warriors expect Anthony Davis to debut Saturday against the Nets, team sources told ESPN, and Stephen Curry could also return from a knee injury.": {
+  "he": "הווריורס מצפים מאנתוני דייוויס לערוך את הופעת הבכורה שלו בשבת נגד הנטס, כך אמרו מקורות בקבוצה ל-ESPN, וגם סטפן קרי עשוי לחזור מפציעה בברך.",
+  "ts": 1798700541.329411
  },
  "The Warriors say Stephen Curry will be listed as day-to-day because of a right knee bone bruise after an MRI on Monday revealed no structural damage.": {
   "he": "הווריורס אומרים שסטפן קרי יופיע ברשימה כמי שזקוק להערכה יומית עקב חבלה בעצם הברך הימנית, לאחר שבדיקת MRI ביום שני לא גילתה נזק מבני.",
@@ -598,6 +610,10 @@
  "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain": {
   "he": "ויקטור וומבניאמה יישב בחוץ במשחק נגד ההוקס לאחר שנקע את הקרסול ביום חג המולד",
   "ts": 1798401364.6077268
+ },
+ "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets": {
+  "he": "הווריורס מצפים שאנתוני דייוויס יתאמן ביום שישי, ויערוך את הופעת הבכורה שלו ביום שבת נגד הנטס",
+  "ts": 1798700540.3391914
  },
  "Warriors star Stephen Curry will get an MRI on his hyperextended right knee and sit out at least Monday's game in Phoenix.": {
   "he": "כוכב הווריורס, סטפן קרי, יעבור בדיקת MRI בברך ימין שנמתחה יתר על המידה, וישב בחוץ לפחות במשחק ביום שני בפיניקס.",
