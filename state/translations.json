@@ -1,8 +1,4 @@
 {
- "'Foundational part of the team's success': Celtics re-sign Brad Stevens": {
-  "he": "\"חלק מהותי מההצלחה של הקבוצה\": הסלטיקס מחדשים את החוזה של בראד סטיבנס",
-  "ts": 1797530381.7953126
- },
  "- Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.": {
   "he": "- ג'ארד מקיין קלע 29 נקודות, ניקולה טופיץ' קלע 20 נקודות, שיא בקריירה שלו, וקבוצת אוקלהומה סיטי ת'אנדר, שסבלה ממחסור בשחקנים עקב פציעות, ניצחה את יוסטון רוקטס בתוצאה 119-102 ביום ראשון.",
   "ts": 1798421282.9665713
@@ -143,10 +139,6 @@
   "he": "אריק מודי מפרט את לוח המשחקים של ה-NBA ביום שלישי, ומדגיש את שחקני הפנטזי שכדאי להוסיף ואת ההימורים שכדאי לבצע.",
   "ts": 1798588268.1373854
  },
- "Eric Moody outlines the fantasy impact on both the Nuggets and Clippers following their trade.": {
-  "he": "אריק מודי מתאר את ההשפעה התיאורטית על הנאגטס ועל הקליפרס בעקבות הטרייד ביניהם.",
-  "ts": 1797530379.4970324
- },
  "Fantasy adds, NBA bets to make for Tuesday: Flagg looks to add to historic run": {
   "he": "תוספות פנטזי, הימורי NBA ליום שלישי: פלאג שואף להוסיף לריצה ההיסטורית",
   "ts": 1798588267.4509025
@@ -154,10 +146,6 @@
  "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?": {
   "he": "פנטזי באסקטבול: מי מושפע יותר מכל מהטרייד של אנתוני דייוויס ל-Warriors?",
   "ts": 1798588270.3322666
- },
- "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic": {
-  "he": "עדכון דירוגי הליגה של נקודות הפנטזי הופס: וומבי תופס את המקום הראשון על חשבון יוקיץ'",
-  "ts": 1797546143.750568
  },
  "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.": {
   "he": "לדברי מקורות ששוחחו עם ESPN, דמר דרוזן, שמתסכל מתפקידו המצטמצם, לא צפוי לחזור לנאגטס בעתיד הקרוב, בעוד נבחנות אפשרויות של טרייד או שחרור.",
@@ -254,6 +242,10 @@
  "Knicks' Josh Hart reflects on his own contract hopes after KAT extension": {
   "he": "ג'וש הארט מהניקס משקף את תקוותיו לגבי החוזה שלו לאחר הארכת החוזה של קאט",
   "ts": 1798421283.729365
+ },
+ "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.": {
+  "he": "לפי מקורות שסיפרו ל-ESPN, קריסטאפס פורזינגיס צפוי לוותר על כמעט 20 מיליון דולר בוויתור על חוזהו בוויזארדס, בעוד מספר קבוצות מתחרות עוקבות אחר הזמינות של דריימונד גרין.",
+  "ts": 1798760925.4057379
  },
  "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said.": {
   "he": "הכוכב של הלייקרס, לוקה דונצ'יץ', סבל מחבלה בשריר הארבע-ראשי הימני במשחק נגד הנאגטס, מה שסיים את הערב שלו מוקדם מהצפוי ביום רביעי, כך מסרה הקבוצה.",
@@ -387,14 +379,6 @@
   "he": "ג'ון קולינס מהפיסטונס יוצא מהמשחק עם פציעה בקרסול, מה שמוסיף לצרות הפציעות של הקבוצה",
   "ts": 1798352214.426375
  },
- "Raptors star Kawhi Leonard underwent an arthroscopic procedure to address his swelling left knee and will miss at least two months, the team announced Thursday.": {
-  "he": "כוכב הראפטורס, קוואי לאונרד, עבר ניתוח ארתרוסקופי כדי לטפל בנפיחות בברכו השמאלית, ויהיה נעדר לפחות חודשיים, הודיעה הקבוצה ביום חמישי.",
-  "ts": 1797546142.9784257
- },
- "Raptors' Leonard out two months after undergoing knee procedure": {
-  "he": "ליאונרד מהראפטורס ייעדר חודשיים לאחר שעבר ניתוח בברך",
-  "ts": 1797546142.0602708
- },
  "Rockets' Kevin Durant, Fred VanVleet sit out loss to Warriors": {
   "he": "קווין דוראנט ופרד ואן-וולט מהרוקטס לא שיחקו בהפסד לווריורס",
   "ts": 1798700542.02806
@@ -423,6 +407,10 @@
   "he": "מקורות: דמר דרוזן, הנאגטס בוחנים פרידה על רקע תסכול מתפקידו",
   "ts": 1798156914.31345
  },
+ "Sources: Kristaps Porzingis to forgo nearly $20M in buyout with Wizards": {
+  "he": "מקורות: קריסטאפס פורזינגיס יוותר על כמעט 20 מיליון דולר בפיצויים מהוויזארדס",
+  "ts": 1798760924.1786067
+ },
  "Sources: Nuggets granting veteran DeMar DeRozan his release": {
   "he": "מקורות: הנאגטס משחררים את הוותיק דמר דרוזן",
   "ts": 1798498264.592672
@@ -438,6 +426,10 @@
  "Sources: Trent to sign with Blazers after release from Bucks": {
   "he": "מקורות: טרנט יחתום אצל הבלייזרס לאחר שוחרר מהבאקס",
   "ts": 1798242626.7948813
+ },
+ "Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain": {
+  "he": "מקורות: הווריורס מאבדים את פודז'ימסקי למשך שבועיים לפחות עקב מתיחה בשריר האלכסוני",
+  "ts": 1798760926.2470365
  },
  "Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain": {
   "he": "מקורות: הוולבס מצפים שקומינגה יחמיץ 3 עד 4 שבועות עקב נקע בכתף",
@@ -455,9 +447,9 @@
   "he": "הבאקס שחררו את גארי טרנט ג'וניור ביום שישי, וכעת טרנט מתכוון לחתום על חוזה מינימום לוותיקים עם הטרייל בלייזרס, כך אמרו מקורות ל-ESPN.",
   "ts": 1798242627.6491203
  },
- "The Celtics have re-signed president of basketball operations Brad Stevens to a multiyear extension, continuing his ties to the franchise for a 15th season and beyond.": {
-  "he": "הסלטיקס חידשו את החוזה של נשיא פעילויות הכדורסל, בראד סטיבנס, להארכה של מספר שנים, ובכך המשיכו את הקשר שלו למועדון לעונה ה-15 ואילך.",
-  "ts": 1797530382.9341407
+ "The Golden State Warriors will be without starting guard Brandin Podziemski for at least two weeks because of an oblique strain, league sources told ESPN.": {
+  "he": "גולדן סטייט ווריורס יהיו ללא הגארד הפותח ברנדין פודז'ימסקי למשך שבועיים לפחות בגלל מתיחה בשריר האלכסוני, כך מסרו מקורות בליגה ל-ESPN.",
+  "ts": 1798760927.272136
  },
  "The Knicks have started 16-16 and struggled on both ends of the court. Do they have any flexibility to improve before the trade deadline?": {
   "he": "הניקס פתחו את העונה עם מאזן של 16-16 והתקשו בשני צדי המגרש. האם יש להם גמישות כלשהי כדי להשתפר לפני המועד האחרון לטריידים?",
@@ -579,10 +571,6 @@
   "he": "עדכון לגבי אליפות ה-NBA והימורים על ה-MVP: היחסים של הווריורס יורדים בעקבות העברה",
   "ts": 1798678686.5565739
  },
- "Updated fantasy basketball rankings for points leagues: Wemby is No. 1, Clippers/Nuggets trade shakes things up.": {
-  "he": "דירוגי פנטזי באסקטבול מעודכנים עבור ליגות נקודות: ומבי הוא מספר 1, העסקה בין הקליפרס לנאגטס מערערת את הסדר.",
-  "ts": 1797546144.5172396
- },
  "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain": {
   "he": "ויקטור וומבניאמה יישב בחוץ במשחק נגד ההוקס לאחר שנקע את הקרסול ביום חג המולד",
   "ts": 1798401364.6077268
@@ -615,10 +603,6 @@
   "he": "יש לנו את החדשות העדכניות ביותר על טריידים ב-NBA, שמועות וניתוחים ממקורבים של ESPN, עם עדכונים יומיים עד למועד האחרון ב-11 בפברואר.",
   "ts": 1798650782.5602345
  },
- "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn.": {
-  "he": "אנחנו מדרגים את עסקאות הטרייד הגדולות ביותר של ה-NBA בעונה זו, כולל העסקה ששלחה את גורדון, נאג'י ובחירות דראפט לקליפרס תמורת האצ'ימורה, ג'ונס ודאן.",
-  "ts": 1797530380.895836
- },
  "Wembanyama returns from ankle injury to lead Spurs past Grizzlies 123-104": {
   "he": "ומבניאמה חוזר מפציעה בקרסול כדי להוביל את הספרס לניצחון על הגריזליס בתוצאה 123-104",
   "ts": 1798613912.0037951
@@ -630,10 +614,6 @@
  "Which NBA players have the most triple-doubles of all time?": {
   "he": "לאילו שחקני NBA יש הכי הרבה טריפל-דאבלים בכל הזמנים?",
   "ts": 1797935867.863096
- },
- "Why Keaton Wagler could be the biggest fantasy winner of the Aaron Gordon trade": {
-  "he": "מדוע קיטון וגלר עשוי להיות המנצח הגדול ביותר של טרייד אהרון גורדון",
-  "ts": 1797530377.5376823
  },
  "Why Luka Doncic's dominance is historic -- but dangerous": {
   "he": "מדוע השליטה של לוקה דונצ'יץ' היא היסטורית – אך מסוכנת",
